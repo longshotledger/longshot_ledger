@@ -1,18 +1,22 @@
 # Record
 
-Generated from `events.jsonl` (28 events, head `2f571755e8cf02cd`). Chain check: **OK**.
+Generated from `events.jsonl` (32 events, head `a772985151a179ee`). Chain check: **OK**.
 
-Every pick counts, hidden or not. Units are 1u flat at the posted price.
+Every pick counts, hidden or not. Units at the posted price: 1u flat through 2026-12-21; from then 0.5u on +1000 or longer, 1.5u on spreads, 1u otherwise. ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 1 | 2 |
-| public | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 1 | 2 |
+| all | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 5 | 2 |
+| public | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 5 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21T20:06 | 2026_15_NE_KC | NE moneyline | +540 | fanduel | public | open |  |
+| 2026-12-21T20:06 | 2026_15_NE_KC | NE +10.5 | -106 | pinnacle | public | open |  |
+| 2026-12-21T20:06 | 2026_15_NE_KC | Eli Raridon under 1.5 receptions | +142 | draftkings | public | open |  |
+| 2026-12-21T20:06 | 2026_15_NE_KC | Reggie Gilliam (NE) anytime TD | +5500 | fanduel | public | open |  |
 | 2026-12-21T20:06 | 2026_15_NE_KC | Kyle Williams (NE) anytime TD | +2500 | draftkings | public | open |  |
 | 2026-12-21T00:13 | 2026_15_DET_MIN | DET moneyline | +168 | fanduel | public | win | +1.68 |
 | 2026-12-21T00:13 | 2026_15_DET_MIN | Amon-Ra St. Brown under 6.5 receptions | +128 | fanduel | public | win | +1.28 |
