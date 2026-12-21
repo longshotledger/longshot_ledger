@@ -1,18 +1,19 @@
 # Record
 
-Generated from `events.jsonl` (27 events, head `07e8ed0df8c24ceb`). Chain check: **OK**.
+Generated from `events.jsonl` (28 events, head `2f571755e8cf02cd`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units are 1u flat at the posted price.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 0 | 2 |
-| public | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 0 | 2 |
+| all | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 1 | 2 |
+| public | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 1 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-21T20:06 | 2026_15_NE_KC | Kyle Williams (NE) anytime TD | +2500 | draftkings | public | open |  |
 | 2026-12-21T00:13 | 2026_15_DET_MIN | DET moneyline | +168 | fanduel | public | win | +1.68 |
 | 2026-12-21T00:13 | 2026_15_DET_MIN | Amon-Ra St. Brown under 6.5 receptions | +128 | fanduel | public | win | +1.28 |
 | 2026-12-21T00:13 | 2026_15_DET_MIN | Cody White (MIN) anytime TD | +1100 | draftkings | public | loss | -1.00 |
