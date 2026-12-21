@@ -1,12 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (32 events, head `a772985151a179ee`). Chain check: **OK**.
+Generated from `events.jsonl` (38 events, head `67115e09dfbbc52e`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: 1u flat through 2026-12-21; from then 0.5u on +1000 or longer, 1.5u on spreads, 1u otherwise. ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 5 | 2 |
+| all | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 11 | 2 |
+| longshots | 0 | 0-0-0 | +0.00 | +0.0% | 0 | 0 | 6 | 0 |
 | public | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 5 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -34,5 +35,5 @@ Every pick counts, hidden or not. Units at the posted price: 1u flat through 202
 
 ## Hidden picks
 
-0 hidden picks: 0 open, 0 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+6 hidden picks: 6 open, 0 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
