@@ -83,3 +83,38 @@ The sample is 130 games, W5-W15; W13 is missing. 442 players with no snaps were 
 - No group meets the bar for an edge claim.
 
 **What this means for the ledger:** sim longshots are tracked here as an open experiment, not sold as a proven edge. Any rule v2, such as shrinking the sim toward the no-vig book price before picking, is a new hypothesis. It is recorded here before it goes live and judged only on picks logged after that.
+
+## Amendment 2026-12-21: NHL anytime goal scorer, rule nhl-v1 (recorded before any NHL pick)
+**Decision:** agreed with the owner on 2026-12-21 after a review of earlier NHL goal-scorer studies. Those studies were all in-sample or post-hoc, so everything from here is forward-only.
+
+**Evidence already seen:**
+- The goal-scorer model is calibrated. Actual/expected goals is 1.01 over about 10.6k player-games.
+- Books' no-vig prices overstate the chances of low-probability scorers. Below a 10% chance, players scored about 0.73 times what the books implied.
+- A season replay at the best book price, using models trained on the same games (so optimistic), returned:
+  - +150 to +300: -2%
+  - +300 to +500: +8%
+  - +500 and longer: +18%
+- Stars lost or were flat in every study.
+- The model beat the closing line by about 1.3-2 points, but that did not turn into profit at every venue. Edge thresholds and timing gave inconsistent results across studies.
+
+**Rule nhl-v1**
+- **When:** one snapshot about 60 minutes before puck drop.
+- **Who qualifies:** players the model expects to dress, who are not flagged as stars, and who are quoted by at least 3 books.
+- **Price:** the best fresh posted price (quoted within 15 minutes) for "to score a goal" among the whitelisted books captured: DraftKings, FanDuel, BetMGM, Caesars and Pinnacle. It must be +300 or longer.
+- **Edge:** the model's probability must exceed the price's implied probability by at least 1 point.
+- **Picks:** the top 3 per game by edge. Each is 1 unit at that book's price.
+- **Ledger:** the `longshots` tier. Picks are hidden; about 65% are drawn public one hour after puck drop.
+- **Grading:**
+  - From the official NHL box score.
+  - A player not in the box score, or with no time on ice, is void.
+  - A player who played and did not score is a loss.
+
+**Prediction (Claude):** ROI between -10% and +10%, and hits at about 0.95 of the model's expected hits. A typical pick is a 15-25% chance at +300 to +600.
+
+**Null:** hits fall below 0.85 of expected, in which case the sim's longshot edge is an artifact.
+
+**What changes the view:**
+- Nothing is claimed before about 400 graded picks, roughly 50-70 hits.
+- After that, the rule is dropped if hits are at or below 0.85 of expected.
+- An edge is claimed only if ROI is above 0 with a game-clustered 90% interval that excludes 0.
+- Any change to the rule becomes nhl-v2, recorded here first.
