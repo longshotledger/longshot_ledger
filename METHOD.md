@@ -24,3 +24,62 @@ The owner has not stated a hypothesis beyond wanting to track "the sims and over
 - **Uncertainty:** a binomial interval on the hit count, plus a bootstrap interval on ROI with picks resampled by game. At about 5% per pick, 100 picks give roughly 5 expected hits. ROI will be noise for a long time, so no claim of edge comes before about 300 picks.
 - **What changes the view:** after 200 or more picks, actual hits at or below 70% of expected hits would point to tail miscalibration, and the rule would be dropped. Actual hits at or above expected, together with a positive closing-line move, would support the edge.
 - **Tuning:** each change to the rule becomes a new version (v2, ...), recorded here before it goes live. Results stay split by version, and only picks logged after a rule was recorded count for that rule.
+
+## Amendment 2026-12-21: strategy review before any public posting
+The prediction below was written at 10:23 CT on 2026-12-21, before any result was looked at. The results were added at 10:27 CT. This public copy was edited the same day to remove internal file paths and study names. No number, prediction or conclusion was changed.
+
+**Question:** before posting publicly, which kinds of longshot actually win? No hypothesis about which kind wins was stated in advance.
+
+**Evidence already seen:**
+- In an earlier backtest, long alternate spreads lost on this sim, with far fewer winners than the sim expected. The sim leans toward the underdog and its game margins run too wide.
+- The sim's moneyline value picks were almost all underdogs, and they lost.
+- In earlier weeks, long-shot TDs at +500 or longer made most of the units in a props backtest: 339 bets, 25 hits. Hits against expected were not computed.
+- This ledger's first 7 graded picks (3-3 plus a void) are too few to mean anything.
+
+**Data:** every sim run published before kickoff in 2026 W5-W15, with the prices quoted at that time.
+- For each game, use the last run published before kickoff.
+- Take the best DraftKings or FanDuel price per player and market.
+- Grade from official box scores. A player with no snaps is a void, as a sportsbook would grade it.
+- Only main lines and anytime TDs have stored prices, so alternate lines are out of scope here.
+
+**Groups, fixed in advance:**
+- ATD yes by best-price bucket: +300-499, +500-999, +1000-1999, +2000 and longer. Each bucket is shown two ways: every player, and EV > 0 only.
+- A replay of rule v1: top 2 per game at +1000 or longer with EV > 0.
+- Plus-money main-line props at +120 or longer with EV > 0.
+
+**Primary metric:** hits against sim-expected hits, with a Poisson-binomial interval.
+**Secondary:**
+- ROI for 1u flat at the best posted price, with a bootstrap interval that resamples by game.
+- The book-implied baseline, for comparison.
+- Results per week.
+
+**Prediction (Claude):**
+- ATD at +1000 or longer: hits come in at 0.75-0.9 of expected (tails overstated), and ROI is negative with or without EV > 0.
+- ATD +500-999: closer to calibrated, ROI between -15% and +5%.
+- EV > 0 selection adds little: high claimed EV mostly marks sim error.
+
+**Null / alternative:** the sim is calibrated in the tails (hits/expected near 1). EV > 0 picks then beat the book-implied baseline, and the +1000 rule shows positive ROI.
+
+**What changes the view:** hits/expected of 0.95 or more, with an interval that excludes 0.8, in a +1000 bucket of 200 or more picks. Anything else means no public claim of edge for that group.
+
+## Result 2026-12-21: strategy review
+The sample is 130 games, W5-W15; W13 is missing. 442 players with no snaps were voided.
+
+**Results:**
+- **Calibration:** the sim's ATD probabilities are right on average. In every probability band, actual hit rates sit within about 2 points of the sim.
+- **Disagreements with the book:** this is where the sim fails.
+  - When the sim says a price is good (EV > 0), hits run 0.70-0.84 of sim-expected, and 0.41 at +2000 and longer.
+  - When the sim says a price is bad, hits run 1.33 of expected.
+  - Where the two disagree, the book is the better forecast.
+- **Rule v1 replay:** 233 picks, 12 hits against 17.2 sim-expected and 10.5 book-implied, +1.0u. The ROI 90% interval runs from -45% to +54%. This is noise, not edge.
+- **By bucket:**
+  - +1000-1999 with EV > 0: +16% ROI on 217 picks, with an interval of -29% to +66%.
+  - +2000 and longer: -35%.
+  - +500-999 with EV > 0: -11%.
+- **Plus-money main-line props with EV > 0:** -12% ROI, with an interval of -21% to -2%.
+
+**Against the predictions:**
+- The tails are overstated, as predicted. Selecting on EV did worse than predicted: it is adverse, not just neutral.
+- No group meets the bar for an edge claim.
+
+**What this means for the ledger:** sim longshots are tracked here as an open experiment, not sold as a proven edge. Any rule v2, such as shrinking the sim toward the no-vig book price before picking, is a new hypothesis. It is recorded here before it goes live and judged only on picks logged after that.
