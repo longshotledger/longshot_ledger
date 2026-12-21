@@ -118,3 +118,9 @@ The sample is 130 games, W5-W15; W13 is missing. 442 players with no snaps were 
 - After that, the rule is dropped if hits are at or below 0.85 of expected.
 - An edge is claimed only if ROI is above 0 with a game-clustered 90% interval that excludes 0.
 - Any change to the rule becomes nhl-v2, recorded here first.
+
+## Amendment 2026-12-21: stake sizes (recorded after the Week 15 Monday picks were logged)
+- Picks logged before this note stay at 1 unit, as they were recorded. That includes the five Week 15 Monday NE@KC picks.
+- From now on, stake follows the kind of bet. Prices of +1000 or longer get 0.5 units, in any market. Spreads get 1.5 units. Everything else gets 1 unit, including moneylines and plus-money props.
+- ROI is units won over units risked. Hit rates and hits against model-expected hits are unchanged and do not depend on stake.
+- The stake is written into each pick when it is logged and is never edited afterwards.
