@@ -1,0 +1,9 @@
+{
+  "about": "Public settings for hidden-pick tiers. Each commit copies its tier's reveal_fraction and reveal time into the chain, so a later change here never alters a pick already committed.",
+  "tiers": {
+    "longshots": {"reveal_fraction": 0.65, "reveal_after_minutes": 60, "probability": false,
+                  "what": "Anytime TDs / goals at long odds, long alternates. About 65% go public an hour after kickoff (drand draw)."},
+    "props": {"reveal_fraction": 0.10, "reveal_after_minutes": 60, "probability": false,
+              "what": "Main-line player props (yards, receptions, carries...). About 10% go public an hour after kickoff (drand draw)."}
+  }
+}
