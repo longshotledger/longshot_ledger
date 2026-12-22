@@ -1,14 +1,14 @@
 # Record
 
-Generated from `events.jsonl` (62 events, head `29c86f228dcfd141`). Chain check: **OK**.
+Generated from `events.jsonl` (66 events, head `5e36a61c40f10562`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: 1u flat through 2026-12-21; from then 0.5u on +1000 or longer, 1.5u on spreads, 1u otherwise. ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 21 | 6-15-0 | +6.46 | +32.3% | 3 | 7 | 5 | 2 |
+| all | 25 | 8-17-0 | +10.80 | +45.0% | 3 | 7 | 1 | 2 |
 | longshots | 10 | 1-9-0 | -0.50 | -5.6% | 3 | 7 | 0 | 0 |
-| public | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 5 | 2 |
+| public | 15 | 7-8-0 | +11.30 | +75.4% | 0 | 0 | 1 | 2 |
 
 ## Picks in the clear (public and revealed)
 
@@ -21,11 +21,11 @@ Every pick counts, hidden or not. Units at the posted price: 1u flat through 202
 | 2026-12-21T23:01 | 2026020587 | Valeri Nichushkin (CBJ) anytime goal | +350 | pinnacle | longshots | loss | -1.00 |
 | 2026-12-21T23:01 | 2026020586 | Justin Barron (STL) anytime goal | +1100 | draftkings | longshots | loss | -0.50 |
 | 2026-12-21T23:01 | 2026020586 | Anton Lundell (FLA) anytime goal | +350 | fanduel | longshots | loss | -1.00 |
-| 2026-12-21T20:06 | 2026_15_NE_KC | NE moneyline | +540 | fanduel | public | open |  |
-| 2026-12-21T20:06 | 2026_15_NE_KC | NE +10.5 | -106 | pinnacle | public | open |  |
-| 2026-12-21T20:06 | 2026_15_NE_KC | Eli Raridon under 1.5 receptions | +142 | draftkings | public | open |  |
+| 2026-12-21T20:06 | 2026_15_NE_KC | NE moneyline | +540 | fanduel | public | win | +5.40 |
+| 2026-12-21T20:06 | 2026_15_NE_KC | NE +10.5 | -106 | pinnacle | public | win | +0.94 |
+| 2026-12-21T20:06 | 2026_15_NE_KC | Eli Raridon under 1.5 receptions | +142 | draftkings | public | loss | -1.00 |
 | 2026-12-21T20:06 | 2026_15_NE_KC | Reggie Gilliam (NE) anytime TD | +5500 | fanduel | public | open |  |
-| 2026-12-21T20:06 | 2026_15_NE_KC | Kyle Williams (NE) anytime TD | +2500 | draftkings | public | open |  |
+| 2026-12-21T20:06 | 2026_15_NE_KC | Kyle Williams (NE) anytime TD | +2500 | draftkings | public | loss | -1.00 |
 | 2026-12-21T00:13 | 2026_15_DET_MIN | DET moneyline | +168 | fanduel | public | win | +1.68 |
 | 2026-12-21T00:13 | 2026_15_DET_MIN | Amon-Ra St. Brown under 6.5 receptions | +128 | fanduel | public | win | +1.28 |
 | 2026-12-21T00:13 | 2026_15_DET_MIN | Cody White (MIN) anytime TD | +1100 | draftkings | public | loss | -1.00 |
