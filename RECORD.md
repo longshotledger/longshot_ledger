@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (58 events, head `77c9fe58418181ce`). Chain check: **OK**.
+Generated from `events.jsonl` (59 events, head `b527f5aa4a3f1bb6`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: 1u flat through 2026-12-21; from then 0.5u on +1000 or longer, 1.5u on spreads, 1u otherwise. ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 17 | 6-11-0 | +9.46 | +57.3% | 2 | 4 | 9 | 2 |
-| longshots | 6 | 1-5-0 | +2.50 | +45.5% | 2 | 4 | 4 | 0 |
+| all | 18 | 6-12-0 | +8.46 | +48.3% | 2 | 5 | 8 | 2 |
+| longshots | 7 | 1-6-0 | +1.50 | +23.1% | 2 | 5 | 3 | 0 |
 | public | 11 | 5-6-0 | +6.96 | +63.3% | 0 | 0 | 5 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -16,7 +16,7 @@ Every pick counts, hidden or not. Units at the posted price: 1u flat through 202
 |---|---|---|---|---|---|---|---|
 | 2026-12-22T02:01 | 2026020589 | William Karlsson (VGK) anytime goal | +360 | fanduel | longshots | open |  |
 | 2026-12-22T02:01 | 2026020589 | Jonas Rondbjerg (VGK) anytime goal | +2000 | draftkings | longshots | open |  |
-| 2026-12-22T01:01 | 2026020588 | Drew O'Connor (VAN) anytime goal | +430 | fanduel | longshots | open |  |
+| 2026-12-22T01:01 | 2026020588 | Drew O'Connor (VAN) anytime goal | +430 | fanduel | longshots | loss | -1.00 |
 | 2026-12-21T23:01 | 2026020587 | Sean Couturier (PHI) anytime goal | +600 | draftkings | longshots | loss | -1.00 |
 | 2026-12-21T23:01 | 2026020587 | Valeri Nichushkin (CBJ) anytime goal | +350 | pinnacle | longshots | loss | -1.00 |
 | 2026-12-21T23:01 | 2026020586 | Justin Barron (STL) anytime goal | +1100 | draftkings | longshots | loss | -0.50 |
