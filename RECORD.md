@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (55 events, head `3f6395da9dbd5f1a`). Chain check: **OK**.
+Generated from `events.jsonl` (58 events, head `77c9fe58418181ce`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: 1u flat through 2026-12-21; from then 0.5u on +1000 or longer, 1.5u on spreads, 1u otherwise. ROI is units over units risked.
 
@@ -14,6 +14,8 @@ Every pick counts, hidden or not. Units at the posted price: 1u flat through 202
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-22T02:01 | 2026020589 | William Karlsson (VGK) anytime goal | +360 | fanduel | longshots | open |  |
+| 2026-12-22T02:01 | 2026020589 | Jonas Rondbjerg (VGK) anytime goal | +2000 | draftkings | longshots | open |  |
 | 2026-12-22T01:01 | 2026020588 | Drew O'Connor (VAN) anytime goal | +430 | fanduel | longshots | open |  |
 | 2026-12-21T23:01 | 2026020587 | Sean Couturier (PHI) anytime goal | +600 | draftkings | longshots | loss | -1.00 |
 | 2026-12-21T23:01 | 2026020587 | Valeri Nichushkin (CBJ) anytime goal | +350 | pinnacle | longshots | loss | -1.00 |
@@ -40,5 +42,5 @@ Every pick counts, hidden or not. Units at the posted price: 1u flat through 202
 
 ## Hidden picks
 
-5 hidden picks: 3 open, 2 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+3 hidden picks: 1 open, 2 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
