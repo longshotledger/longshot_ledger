@@ -2,7 +2,7 @@
 
 Generated from `events.jsonl` (99 events, head `262d914f83949eb2`). Chain check: **OK**.
 
-Every pick counts, hidden or not. Units at the posted price: 1u flat through 2026-12-21; from then 0.5u on +1000 or longer, 1.5u on spreads, 1u otherwise. ROI is units over units risked.
+Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
