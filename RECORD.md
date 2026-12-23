@@ -1,24 +1,25 @@
 # Record
 
-Generated from `events.jsonl` (128 events, head `f49d28621b45ded7`). Chain check: **OK**.
+Generated from `events.jsonl` (133 events, head `55b98fb8e14556b5`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 41 | 10-31-0 | +12.30 | +31.6% | 12 | 14 | 13 | 2 |
-| longshots | 26 | 3-23-0 | +1.00 | +4.2% | 12 | 14 | 12 | 0 |
+| all | 44 | 10-34-0 | +9.30 | +22.1% | 13 | 16 | 10 | 2 |
+| longshots | 29 | 3-26-0 | -2.00 | -7.4% | 13 | 16 | 9 | 0 |
 | public | 15 | 7-8-0 | +11.30 | +75.4% | 0 | 0 | 1 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-23T01:38 | 2026020599 | Mason Marchment (SJS) anytime goal | +300 | pinnacle | longshots | open |  |
 | 2026-12-23T01:28 | 2026020600 | Tristan Luneau (ANA) anytime goal | +950 | draftkings | longshots | open |  |
 | 2026-12-22T23:58 | 2026020598 | Michael McCarron (MIN) anytime goal | +700 | fanduel | longshots | open |  |
 | 2026-12-22T23:58 | 2026020598 | Blake Coleman (MIN) anytime goal | +310 | draftkings | longshots | open |  |
-| 2026-12-22T23:58 | 2026020597 | Martin Pospisil (CGY) anytime goal | +900 | draftkings | longshots | open |  |
-| 2026-12-22T23:58 | 2026020597 | Mikael Backlund (CGY) anytime goal | +500 | fanduel | longshots | open |  |
+| 2026-12-22T23:58 | 2026020597 | Martin Pospisil (CGY) anytime goal | +900 | draftkings | longshots | loss | -1.00 |
+| 2026-12-22T23:58 | 2026020597 | Mikael Backlund (CGY) anytime goal | +500 | fanduel | longshots | loss | -1.00 |
 | 2026-12-22T23:58 | 2026020596 | Jack Drury (NSH) anytime goal | +900 | fanduel | longshots | open |  |
 | 2026-12-22T23:58 | 2026020596 | Roman Josi (NSH) anytime goal | +390 | draftkings | longshots | open |  |
 | 2026-12-22T23:58 | 2026020596 | Morgan Barron (WPG) anytime goal | +500 | fanduel | longshots | open |  |
@@ -57,5 +58,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-16 hidden picks: 4 open, 12 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+15 hidden picks: 2 open, 13 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
