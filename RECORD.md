@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (116 events, head `bb5923896bd1ef79`). Chain check: **OK**.
+Generated from `events.jsonl` (123 events, head `a04dd4939f151020`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 31 | 9-22-0 | +12.80 | +43.4% | 6 | 10 | 23 | 2 |
-| longshots | 16 | 2-14-0 | +1.50 | +10.3% | 6 | 10 | 22 | 0 |
+| all | 38 | 9-29-0 | +6.30 | +17.3% | 11 | 12 | 16 | 2 |
+| longshots | 23 | 2-21-0 | -5.00 | -23.3% | 11 | 12 | 15 | 0 |
 | public | 15 | 7-8-0 | +11.30 | +75.4% | 0 | 0 | 1 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -24,8 +24,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-22T23:03 | 2026020595 | Darren Raddysh (TOR) anytime goal | +600 | fanduel | longshots | loss | -1.00 |
 | 2026-12-22T23:03 | 2026020595 | Simon Edvinsson (DET) anytime goal | +1200 | draftkings | longshots | loss | -0.50 |
 | 2026-12-22T23:03 | 2026020595 | Justin Faulk (DET) anytime goal | +850 | draftkings | longshots | loss | -1.00 |
-| 2026-12-22T23:03 | 2026020593 | Justin Danforth (BUF) anytime goal | +950 | draftkings | longshots | open |  |
-| 2026-12-22T23:03 | 2026020592 | Tye Kartye (NYR) anytime goal | +475 | draftkings | longshots | open |  |
+| 2026-12-22T23:03 | 2026020593 | Justin Danforth (BUF) anytime goal | +950 | draftkings | longshots | loss | -1.00 |
+| 2026-12-22T23:03 | 2026020592 | Tye Kartye (NYR) anytime goal | +475 | draftkings | longshots | loss | -1.00 |
 | 2026-12-22T23:03 | 2026020590 | Justin Barron (STL) anytime goal | +1300 | draftkings | longshots | open |  |
 | 2026-12-22T23:03 | 2026020590 | John Carlson (TBL) anytime goal | +500 | fanduel | longshots | open |  |
 | 2026-12-22T02:01 | 2026020589 | William Karlsson (VGK) anytime goal | +360 | fanduel | longshots | loss | -1.00 |
@@ -56,5 +56,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-17 hidden picks: 11 open, 6 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+17 hidden picks: 6 open, 11 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
