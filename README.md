@@ -53,7 +53,7 @@ Settings live in [`tiers.json`](tiers.json). Model probabilities are not include
 
 ## Grading
 
-- **Odds:** every pick is 1 unit at a named book's posted American odds, as quoted before kickoff. No -110 stand-ins.
+- **Odds:** every pick is graded at a named book's posted American odds, as quoted before kickoff. Its stake (0.5, 1 or 1.5 units by kind of bet, see METHOD.md) is fixed when it is logged. No -110 stand-ins.
 - **Results:** taken from official box scores.
   - Public picks: the verifier recomputes profit from the odds.
   - Revealed picks: profit must match the revealed odds, or verification fails.

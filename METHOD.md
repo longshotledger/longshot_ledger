@@ -124,3 +124,11 @@ The sample is 130 games, W5-W15; W13 is missing. 442 players with no snaps were 
 - From now on, stake follows the kind of bet. Prices of +1000 or longer get 0.5 units, in any market. Spreads get 1.5 units. Everything else gets 1 unit, including moneylines and plus-money props.
 - ROI is units won over units risked. Hit rates and hits against model-expected hits are unchanged and do not depend on stake.
 - The stake is written into each pick when it is logged and is never edited afterwards.
+
+## Amendment 2026-12-22: stake sizes by kind of bet
+For picks logged from now on, the first match applies:
+- Anytime TDs at any odds: 0.5 units. Anything else at +1000 or longer: 0.5 units.
+- Spreads and moneyline favorites: 1.5 units.
+- Everything else, including moneyline underdogs and props: 1 unit.
+
+Picks logged before this note keep the stake they were logged with.
