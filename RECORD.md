@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (102 events, head `fb3c1aaec746c4f5`). Chain check: **OK**.
+Generated from `events.jsonl` (110 events, head `2105505c3ea642d3`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,13 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-22T23:58 | 2026020598 | Michael McCarron (MIN) anytime goal | +700 | fanduel | longshots | open |  |
+| 2026-12-22T23:58 | 2026020598 | Blake Coleman (MIN) anytime goal | +310 | draftkings | longshots | open |  |
+| 2026-12-22T23:58 | 2026020597 | Martin Pospisil (CGY) anytime goal | +900 | draftkings | longshots | open |  |
+| 2026-12-22T23:58 | 2026020597 | Mikael Backlund (CGY) anytime goal | +500 | fanduel | longshots | open |  |
+| 2026-12-22T23:58 | 2026020596 | Jack Drury (NSH) anytime goal | +900 | fanduel | longshots | open |  |
+| 2026-12-22T23:58 | 2026020596 | Roman Josi (NSH) anytime goal | +390 | draftkings | longshots | open |  |
+| 2026-12-22T23:58 | 2026020596 | Morgan Barron (WPG) anytime goal | +500 | fanduel | longshots | open |  |
 | 2026-12-22T23:03 | 2026020595 | Darren Raddysh (TOR) anytime goal | +600 | fanduel | longshots | open |  |
 | 2026-12-22T23:03 | 2026020595 | Simon Edvinsson (DET) anytime goal | +1200 | draftkings | longshots | open |  |
 | 2026-12-22T23:03 | 2026020595 | Justin Faulk (DET) anytime goal | +850 | draftkings | longshots | open |  |
@@ -49,5 +56,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-24 hidden picks: 21 open, 3 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+17 hidden picks: 14 open, 3 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
