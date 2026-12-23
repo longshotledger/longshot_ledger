@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (123 events, head `a04dd4939f151020`). Chain check: **OK**.
+Generated from `events.jsonl` (126 events, head `12739073d5f78a5e`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 38 | 9-29-0 | +6.30 | +17.3% | 11 | 12 | 16 | 2 |
-| longshots | 23 | 2-21-0 | -5.00 | -23.3% | 11 | 12 | 15 | 0 |
+| all | 41 | 10-31-0 | +12.30 | +31.6% | 12 | 14 | 13 | 2 |
+| longshots | 26 | 3-23-0 | +1.00 | +4.2% | 12 | 14 | 12 | 0 |
 | public | 15 | 7-8-0 | +11.30 | +75.4% | 0 | 0 | 1 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -26,8 +26,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-22T23:03 | 2026020595 | Justin Faulk (DET) anytime goal | +850 | draftkings | longshots | loss | -1.00 |
 | 2026-12-22T23:03 | 2026020593 | Justin Danforth (BUF) anytime goal | +950 | draftkings | longshots | loss | -1.00 |
 | 2026-12-22T23:03 | 2026020592 | Tye Kartye (NYR) anytime goal | +475 | draftkings | longshots | loss | -1.00 |
-| 2026-12-22T23:03 | 2026020590 | Justin Barron (STL) anytime goal | +1300 | draftkings | longshots | open |  |
-| 2026-12-22T23:03 | 2026020590 | John Carlson (TBL) anytime goal | +500 | fanduel | longshots | open |  |
+| 2026-12-22T23:03 | 2026020590 | Justin Barron (STL) anytime goal | +1300 | draftkings | longshots | loss | -0.50 |
+| 2026-12-22T23:03 | 2026020590 | John Carlson (TBL) anytime goal | +500 | fanduel | longshots | loss | -1.00 |
 | 2026-12-22T02:01 | 2026020589 | William Karlsson (VGK) anytime goal | +360 | fanduel | longshots | loss | -1.00 |
 | 2026-12-22T02:01 | 2026020589 | Jonas Rondbjerg (VGK) anytime goal | +2000 | draftkings | longshots | loss | -0.50 |
 | 2026-12-22T01:01 | 2026020588 | Drew O'Connor (VAN) anytime goal | +430 | fanduel | longshots | loss | -1.00 |
@@ -56,5 +56,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-17 hidden picks: 6 open, 11 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+17 hidden picks: 5 open, 12 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
