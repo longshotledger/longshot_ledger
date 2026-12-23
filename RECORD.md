@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (126 events, head `12739073d5f78a5e`). Chain check: **OK**.
+Generated from `events.jsonl` (128 events, head `f49d28621b45ded7`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,7 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-23T01:28 | 2026020600 | Tristan Luneau (ANA) anytime goal | +950 | draftkings | longshots | open |  |
 | 2026-12-22T23:58 | 2026020598 | Michael McCarron (MIN) anytime goal | +700 | fanduel | longshots | open |  |
 | 2026-12-22T23:58 | 2026020598 | Blake Coleman (MIN) anytime goal | +310 | draftkings | longshots | open |  |
 | 2026-12-22T23:58 | 2026020597 | Martin Pospisil (CGY) anytime goal | +900 | draftkings | longshots | open |  |
@@ -56,5 +57,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-17 hidden picks: 5 open, 12 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+16 hidden picks: 4 open, 12 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
