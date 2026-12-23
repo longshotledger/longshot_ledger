@@ -1,20 +1,20 @@
 # Record
 
-Generated from `events.jsonl` (140 events, head `e8e9386e42341802`). Chain check: **OK**.
+Generated from `events.jsonl` (142 events, head `dab73f243c3b2ad5`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 51 | 11-40-0 | +8.30 | +17.0% | 14 | 22 | 3 | 2 |
-| longshots | 36 | 4-32-0 | -3.00 | -8.8% | 14 | 22 | 2 | 0 |
+| all | 53 | 12-41-0 | +13.30 | +26.1% | 15 | 23 | 1 | 2 |
+| longshots | 38 | 5-33-0 | +2.00 | +5.6% | 15 | 23 | 0 | 0 |
 | public | 15 | 7-8-0 | +11.30 | +75.4% | 0 | 0 | 1 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
-| 2026-12-23T01:38 | 2026020599 | Mason Marchment (SJS) anytime goal | +300 | pinnacle | longshots | open |  |
+| 2026-12-23T01:38 | 2026020599 | Mason Marchment (SJS) anytime goal | +300 | pinnacle | longshots | loss | -1.00 |
 | 2026-12-23T01:28 | 2026020600 | Tristan Luneau (ANA) anytime goal | +950 | draftkings | longshots | loss | -1.00 |
 | 2026-12-22T23:58 | 2026020598 | Michael McCarron (MIN) anytime goal | +700 | fanduel | longshots | loss | -1.00 |
 | 2026-12-22T23:58 | 2026020598 | Blake Coleman (MIN) anytime goal | +310 | draftkings | longshots | loss | -1.00 |
@@ -58,5 +58,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-15 hidden picks: 1 open, 14 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+15 hidden picks: 0 open, 15 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
