@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (133 events, head `55b98fb8e14556b5`). Chain check: **OK**.
+Generated from `events.jsonl` (136 events, head `007c879a7bd6f0b8`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 44 | 10-34-0 | +9.30 | +22.1% | 13 | 16 | 10 | 2 |
-| longshots | 29 | 3-26-0 | -2.00 | -7.4% | 13 | 16 | 9 | 0 |
+| all | 47 | 10-37-0 | +6.30 | +14.0% | 14 | 18 | 7 | 2 |
+| longshots | 32 | 3-29-0 | -5.00 | -16.7% | 14 | 18 | 6 | 0 |
 | public | 15 | 7-8-0 | +11.30 | +75.4% | 0 | 0 | 1 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -16,8 +16,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 |---|---|---|---|---|---|---|---|
 | 2026-12-23T01:38 | 2026020599 | Mason Marchment (SJS) anytime goal | +300 | pinnacle | longshots | open |  |
 | 2026-12-23T01:28 | 2026020600 | Tristan Luneau (ANA) anytime goal | +950 | draftkings | longshots | open |  |
-| 2026-12-22T23:58 | 2026020598 | Michael McCarron (MIN) anytime goal | +700 | fanduel | longshots | open |  |
-| 2026-12-22T23:58 | 2026020598 | Blake Coleman (MIN) anytime goal | +310 | draftkings | longshots | open |  |
+| 2026-12-22T23:58 | 2026020598 | Michael McCarron (MIN) anytime goal | +700 | fanduel | longshots | loss | -1.00 |
+| 2026-12-22T23:58 | 2026020598 | Blake Coleman (MIN) anytime goal | +310 | draftkings | longshots | loss | -1.00 |
 | 2026-12-22T23:58 | 2026020597 | Martin Pospisil (CGY) anytime goal | +900 | draftkings | longshots | loss | -1.00 |
 | 2026-12-22T23:58 | 2026020597 | Mikael Backlund (CGY) anytime goal | +500 | fanduel | longshots | loss | -1.00 |
 | 2026-12-22T23:58 | 2026020596 | Jack Drury (NSH) anytime goal | +900 | fanduel | longshots | open |  |
@@ -58,5 +58,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-15 hidden picks: 2 open, 13 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+15 hidden picks: 1 open, 14 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
