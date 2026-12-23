@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (136 events, head `007c879a7bd6f0b8`). Chain check: **OK**.
+Generated from `events.jsonl` (139 events, head `951e925933eb2a2f`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 47 | 10-37-0 | +6.30 | +14.0% | 14 | 18 | 7 | 2 |
-| longshots | 32 | 3-29-0 | -5.00 | -16.7% | 14 | 18 | 6 | 0 |
+| all | 50 | 11-39-0 | +9.30 | +19.4% | 14 | 21 | 4 | 2 |
+| longshots | 35 | 4-31-0 | -2.00 | -6.1% | 14 | 21 | 3 | 0 |
 | public | 15 | 7-8-0 | +11.30 | +75.4% | 0 | 0 | 1 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -20,9 +20,9 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-22T23:58 | 2026020598 | Blake Coleman (MIN) anytime goal | +310 | draftkings | longshots | loss | -1.00 |
 | 2026-12-22T23:58 | 2026020597 | Martin Pospisil (CGY) anytime goal | +900 | draftkings | longshots | loss | -1.00 |
 | 2026-12-22T23:58 | 2026020597 | Mikael Backlund (CGY) anytime goal | +500 | fanduel | longshots | loss | -1.00 |
-| 2026-12-22T23:58 | 2026020596 | Jack Drury (NSH) anytime goal | +900 | fanduel | longshots | open |  |
-| 2026-12-22T23:58 | 2026020596 | Roman Josi (NSH) anytime goal | +390 | draftkings | longshots | open |  |
-| 2026-12-22T23:58 | 2026020596 | Morgan Barron (WPG) anytime goal | +500 | fanduel | longshots | open |  |
+| 2026-12-22T23:58 | 2026020596 | Jack Drury (NSH) anytime goal | +900 | fanduel | longshots | loss | -1.00 |
+| 2026-12-22T23:58 | 2026020596 | Roman Josi (NSH) anytime goal | +390 | draftkings | longshots | loss | -1.00 |
+| 2026-12-22T23:58 | 2026020596 | Morgan Barron (WPG) anytime goal | +500 | fanduel | longshots | win | +5.00 |
 | 2026-12-22T23:03 | 2026020595 | Darren Raddysh (TOR) anytime goal | +600 | fanduel | longshots | loss | -1.00 |
 | 2026-12-22T23:03 | 2026020595 | Simon Edvinsson (DET) anytime goal | +1200 | draftkings | longshots | loss | -0.50 |
 | 2026-12-22T23:03 | 2026020595 | Justin Faulk (DET) anytime goal | +850 | draftkings | longshots | loss | -1.00 |
