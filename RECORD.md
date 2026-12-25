@@ -1,24 +1,24 @@
 # Record
 
-Generated from `events.jsonl` (148 events, head `6f676ec07518da53`). Chain check: **OK**.
+Generated from `events.jsonl` (153 events, head `9c30b59245e989aa`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 54 | 12-42-0 | +12.30 | +23.7% | 15 | 23 | 5 | 2 |
+| all | 59 | 14-45-0 | +12.88 | +22.8% | 15 | 23 | 0 | 2 |
 | longshots | 38 | 5-33-0 | +2.00 | +5.6% | 15 | 23 | 0 | 0 |
-| public | 16 | 7-9-0 | +10.30 | +64.4% | 0 | 0 | 5 | 2 |
+| public | 21 | 9-12-0 | +10.88 | +53.1% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
-| 2026-12-24T21:46 | 2026_16_HOU_PHI | PHI moneyline | +245 | fanduel | public | open |  |
-| 2026-12-24T21:46 | 2026_16_HOU_PHI | PHI +6.5 | -109 | pinnacle | public | open |  |
-| 2026-12-24T21:46 | 2026_16_HOU_PHI | DeVonta Smith under 4.5 receptions | +120 | draftkings | public | open |  |
-| 2026-12-24T21:46 | 2026_16_HOU_PHI | AJ Dillon (PHI) anytime TD | +850 | draftkings | public | open |  |
-| 2026-12-24T21:46 | 2026_16_HOU_PHI | Elijah Moore (PHI) anytime TD | +1400 | draftkings | public | open |  |
+| 2026-12-24T21:46 | 2026_16_HOU_PHI | PHI moneyline | +245 | fanduel | public | loss | -1.00 |
+| 2026-12-24T21:46 | 2026_16_HOU_PHI | PHI +6.5 | -109 | pinnacle | public | win | +1.38 |
+| 2026-12-24T21:46 | 2026_16_HOU_PHI | DeVonta Smith under 4.5 receptions | +120 | draftkings | public | win | +1.20 |
+| 2026-12-24T21:46 | 2026_16_HOU_PHI | AJ Dillon (PHI) anytime TD | +850 | draftkings | public | loss | -0.50 |
+| 2026-12-24T21:46 | 2026_16_HOU_PHI | Elijah Moore (PHI) anytime TD | +1400 | draftkings | public | loss | -0.50 |
 | 2026-12-23T01:38 | 2026020599 | Mason Marchment (SJS) anytime goal | +300 | pinnacle | longshots | loss | -1.00 |
 | 2026-12-23T01:28 | 2026020600 | Tristan Luneau (ANA) anytime goal | +950 | draftkings | longshots | loss | -1.00 |
 | 2026-12-22T23:58 | 2026020598 | Michael McCarron (MIN) anytime goal | +700 | fanduel | longshots | loss | -1.00 |
