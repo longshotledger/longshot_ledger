@@ -1,19 +1,21 @@
 # Record
 
-Generated from `events.jsonl` (159 events, head `35a1127a709c4486`). Chain check: **OK**.
+Generated from `events.jsonl` (161 events, head `efd0ebb13c37e707`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 59 | 14-45-0 | +12.88 | +22.8% | 15 | 23 | 6 | 2 |
+| all | 59 | 14-45-0 | +12.88 | +22.8% | 15 | 23 | 8 | 2 |
 | longshots | 38 | 5-33-0 | +2.00 | +5.6% | 15 | 23 | 0 | 0 |
-| public | 21 | 9-12-0 | +10.88 | +53.1% | 0 | 0 | 6 | 2 |
+| public | 21 | 9-12-0 | +10.88 | +53.1% | 0 | 0 | 8 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-26T00:25 | 2026_16_LAR_SEA | LAR moneyline | +176 | fanduel | public | open |  |
+| 2026-12-26T00:25 | 2026_16_LAR_SEA | AJ Barner over 2.5 receptions | +109 | pinnacle | public | open |  |
 | 2026-12-25T16:51 | 2026_16_BUF_DEN | DEN moneyline | +154 | pinnacle | public | open |  |
 | 2026-12-25T16:51 | 2026_16_BUF_DEN | Adam Trautman over 1.5 receptions | +177 | pinnacle | public | open |  |
 | 2026-12-25T16:50 | 2026_16_GB_CHI | GB moneyline | +154 | draftkings | public | open |  |
