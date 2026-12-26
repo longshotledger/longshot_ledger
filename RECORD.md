@@ -1,14 +1,14 @@
 # Record
 
-Generated from `events.jsonl` (167 events, head `ef3d18530dc0017d`). Chain check: **OK**.
+Generated from `events.jsonl` (169 events, head `0d0062d20e96d566`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 65 | 16-49-0 | +11.82 | +18.9% | 15 | 23 | 2 | 2 |
+| all | 67 | 16-51-0 | +10.82 | +17.0% | 15 | 23 | 0 | 2 |
 | longshots | 38 | 5-33-0 | +2.00 | +5.6% | 15 | 23 | 0 | 0 |
-| public | 27 | 11-16-0 | +9.82 | +37.0% | 0 | 0 | 2 | 2 |
+| public | 29 | 11-18-0 | +8.82 | +32.1% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
 
@@ -20,8 +20,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-25T16:51 | 2026_16_BUF_DEN | Adam Trautman over 1.5 receptions | +177 | pinnacle | public | loss | -1.00 |
 | 2026-12-25T16:50 | 2026_16_GB_CHI | GB moneyline | +154 | draftkings | public | loss | -1.00 |
 | 2026-12-25T16:50 | 2026_16_GB_CHI | Sam Roush over 1.5 receptions | +185 | pinnacle | public | win | +1.85 |
-| 2026-12-25T16:50 | 2026_16_GB_CHI | Bo Melton (GB) anytime TD | +2000 | draftkings | public | open |  |
-| 2026-12-25T16:50 | 2026_16_GB_CHI | Qadir Ismail (CHI) anytime TD | +2700 | fanduel | public | open |  |
+| 2026-12-25T16:50 | 2026_16_GB_CHI | Bo Melton (GB) anytime TD | +2000 | draftkings | public | loss | -0.50 |
+| 2026-12-25T16:50 | 2026_16_GB_CHI | Qadir Ismail (CHI) anytime TD | +2700 | fanduel | public | loss | -0.50 |
 | 2026-12-24T21:46 | 2026_16_HOU_PHI | PHI moneyline | +245 | fanduel | public | loss | -1.00 |
 | 2026-12-24T21:46 | 2026_16_HOU_PHI | PHI +6.5 | -109 | pinnacle | public | win | +1.38 |
 | 2026-12-24T21:46 | 2026_16_HOU_PHI | DeVonta Smith under 4.5 receptions | +120 | draftkings | public | win | +1.20 |
