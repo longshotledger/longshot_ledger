@@ -1,19 +1,21 @@
 # Record
 
-Generated from `events.jsonl` (304 events, head `03c9b3d9046fe81e`). Chain check: **OK**.
+Generated from `events.jsonl` (306 events, head `140d965e6e4d3eca`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 103 | 21-82-0 | +4.33 | +4.6% | 22 | 46 | 32 | 2 |
+| all | 103 | 21-82-0 | +4.33 | +4.6% | 22 | 46 | 34 | 2 |
 | longshots | 68 | 7-61-0 | -13.50 | -21.9% | 22 | 46 | 13 | 0 |
-| public | 35 | 14-21-0 | +17.83 | +54.9% | 0 | 0 | 19 | 2 |
+| public | 35 | 14-21-0 | +17.83 | +54.9% | 0 | 0 | 21 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-27T23:54 | 2026_16_JAX_DAL | DAL moneyline | +154 | fanduel | public | open |  |
+| 2026-12-27T23:54 | 2026_16_JAX_DAL | Josh Cameron over 1.5 receptions | -107 | pinnacle | public | open |  |
 | 2026-12-27T20:59 | 2026020614 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | open |  |
 | 2026-12-27T20:59 | 2026020614 | Pius Suter (STL) anytime goal | +550 | draftkings | longshots | open |  |
 | 2026-12-27T20:06 | 2026_16_SF_KC | SF -2.5 | -102 | pinnacle | public | open |  |
