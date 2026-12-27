@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (291 events, head `4eff7645a1c538e0`). Chain check: **OK**.
+Generated from `events.jsonl` (294 events, head `eac6d4a80cf0d72d`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 100 | 21-79-0 | +7.33 | +8.1% | 22 | 43 | 28 | 2 |
-| longshots | 65 | 7-58-0 | -10.50 | -17.9% | 22 | 43 | 9 | 0 |
+| all | 103 | 21-82-0 | +4.33 | +4.6% | 22 | 46 | 25 | 2 |
+| longshots | 68 | 7-61-0 | -13.50 | -21.9% | 22 | 46 | 6 | 0 |
 | public | 35 | 14-21-0 | +17.83 | +54.9% | 0 | 0 | 19 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -19,9 +19,9 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-27T20:06 | 2026_16_SF_KC | Andrew Armstrong (KC) anytime TD | +2800 | draftkings | public | open |  |
 | 2026-12-27T20:06 | 2026_16_TEN_LV | TEN moneyline | +133 | pinnacle | public | open |  |
 | 2026-12-27T20:06 | 2026_16_TEN_LV | Brock Bowers under 6.5 receptions | -114 | fanduel | public | open |  |
-| 2026-12-27T18:58 | 2026020612 | Alex Bump (PHI) anytime goal | +500 | draftkings | longshots | open |  |
-| 2026-12-27T18:58 | 2026020612 | Anton Frondell (CHI) anytime goal | +320 | draftkings | longshots | open |  |
-| 2026-12-27T18:58 | 2026020612 | Sean Couturier (PHI) anytime goal | +600 | draftkings | longshots | open |  |
+| 2026-12-27T18:58 | 2026020612 | Alex Bump (PHI) anytime goal | +500 | draftkings | longshots | loss | -1.00 |
+| 2026-12-27T18:58 | 2026020612 | Anton Frondell (CHI) anytime goal | +320 | draftkings | longshots | loss | -1.00 |
+| 2026-12-27T18:58 | 2026020612 | Sean Couturier (PHI) anytime goal | +600 | draftkings | longshots | loss | -1.00 |
 | 2026-12-27T17:23 | 2026_16_NE_NYJ | Isaiah Williams (NYJ) anytime TD | +1900 | fanduel | public | open |  |
 | 2026-12-27T17:23 | 2026_16_LAC_MIA | MIA moneyline | +192 | pinnacle | public | open |  |
 | 2026-12-27T17:23 | 2026_16_LAC_MIA | Ladd McConkey under 4.5 receptions | +111 | pinnacle | public | open |  |
