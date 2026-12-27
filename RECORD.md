@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (211 events, head `f6c25e5df50db326`). Chain check: **OK**.
+Generated from `events.jsonl` (214 events, head `20a1d1caa58c60d4`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 67 | 16-51-0 | +10.82 | +17.0% | 15 | 23 | 27 | 2 |
-| longshots | 38 | 5-33-0 | +2.00 | +5.6% | 15 | 23 | 21 | 0 |
+| all | 70 | 16-54-0 | +8.82 | +13.5% | 16 | 25 | 24 | 2 |
+| longshots | 41 | 5-36-0 | +0.00 | +0.0% | 16 | 25 | 18 | 0 |
 | public | 29 | 11-18-0 | +8.82 | +32.1% | 0 | 0 | 6 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -29,8 +29,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-26T22:59 | 2026020602 | Mason Lohrei (BOS) anytime goal | +1000 | draftkings | longshots | open |  |
 | 2026-12-26T22:59 | 2026020602 | Emil Heineman (NYI) anytime goal | +340 | fanduel | longshots | open |  |
 | 2026-12-26T22:59 | 2026020602 | Logan Stanley (NYI) anytime goal | +2200 | draftkings | longshots | open |  |
-| 2026-12-26T21:58 | 2026020601 | Uvis Balinskis (FLA) anytime goal | +2500 | draftkings | longshots | open |  |
-| 2026-12-26T21:58 | 2026020601 | Zemgus Girgensons (TBL) anytime goal | +1000 | fanduel | longshots | open |  |
+| 2026-12-26T21:58 | 2026020601 | Uvis Balinskis (FLA) anytime goal | +2500 | draftkings | longshots | loss | -0.50 |
+| 2026-12-26T21:58 | 2026020601 | Zemgus Girgensons (TBL) anytime goal | +1000 | fanduel | longshots | loss | -0.50 |
 | 2026-12-26T20:18 | 2026_16_CIN_IND | IND moneyline | +410 | fanduel | public | open |  |
 | 2026-12-26T20:18 | 2026_16_CIN_IND | Andrei Iosivas over 1.5 receptions | +168 | fanduel | public | open |  |
 | 2026-12-26T00:25 | 2026_16_LAR_SEA | LAR moneyline | +176 | fanduel | public | loss | -1.00 |
@@ -90,5 +90,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-23 hidden picks: 8 open, 15 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+23 hidden picks: 7 open, 16 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
