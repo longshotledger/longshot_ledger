@@ -1,19 +1,24 @@
 # Record
 
-Generated from `events.jsonl` (259 events, head `2d31e1218cae7d76`). Chain check: **OK**.
+Generated from `events.jsonl` (264 events, head `982f0cf1f0085412`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 100 | 21-79-0 | +7.33 | +8.1% | 22 | 43 | 0 | 2 |
+| all | 100 | 21-79-0 | +7.33 | +8.1% | 22 | 43 | 5 | 2 |
 | longshots | 65 | 7-58-0 | -10.50 | -17.9% | 22 | 43 | 0 | 0 |
-| public | 35 | 14-21-0 | +17.83 | +54.9% | 0 | 0 | 0 | 2 |
+| public | 35 | 14-21-0 | +17.83 | +54.9% | 0 | 0 | 5 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-27T17:01 | 2026_16_ARI_NO | ARI moneyline | +300 | fanduel | public | open |  |
+| 2026-12-27T17:01 | 2026_16_NE_NYJ | Omar Cooper Jr. under 2.5 receptions | -123 | draftkings | public | open |  |
+| 2026-12-27T17:01 | 2026_16_CAR_PIT | Roman Wilson (PIT) anytime TD | +1100 | fanduel | public | open |  |
+| 2026-12-27T17:01 | 2026_16_NE_NYJ | Efton Chism III (NE) anytime TD | +2200 | fanduel | public | open |  |
+| 2026-12-27T17:01 | 2026_16_CAR_PIT | John Metchie III (CAR) anytime TD | +1200 | draftkings | public | open |  |
 | 2026-12-27T02:01 | 2026020611 | Michael Kesselring (SJS) anytime goal | +2200 | draftkings | longshots | loss | -0.50 |
 | 2026-12-27T02:01 | 2026020611 | Kiefer Sherwood (SJS) anytime goal | +430 | fanduel | longshots | loss | -1.00 |
 | 2026-12-27T02:01 | 2026020610 | Mats Zuccarello (LAK) anytime goal | +430 | fanduel | longshots | loss | -1.00 |
