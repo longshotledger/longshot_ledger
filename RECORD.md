@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (301 events, head `4b34c9d0acd60719`). Chain check: **OK**.
+Generated from `events.jsonl` (304 events, head `03c9b3d9046fe81e`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-27T20:59 | 2026020614 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | open |  |
+| 2026-12-27T20:59 | 2026020614 | Pius Suter (STL) anytime goal | +550 | draftkings | longshots | open |  |
 | 2026-12-27T20:06 | 2026_16_SF_KC | SF -2.5 | -102 | pinnacle | public | open |  |
 | 2026-12-27T20:06 | 2026_16_SF_KC | Xavier Worthy over 1.5 receptions | +130 | fanduel | public | open |  |
 | 2026-12-27T20:06 | 2026_16_SF_KC | Andrew Armstrong (KC) anytime TD | +2800 | draftkings | public | open |  |
@@ -119,5 +121,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-35 hidden picks: 13 open, 22 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+33 hidden picks: 11 open, 22 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
