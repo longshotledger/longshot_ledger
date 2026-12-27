@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (242 events, head `8f3d3429274b8782`). Chain check: **OK**.
+Generated from `events.jsonl` (247 events, head `77bcc439f60c5d6b`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,10 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-27T02:01 | 2026020611 | Michael Kesselring (SJS) anytime goal | +2200 | draftkings | longshots | open |  |
+| 2026-12-27T02:01 | 2026020611 | Kiefer Sherwood (SJS) anytime goal | +430 | fanduel | longshots | open |  |
+| 2026-12-27T02:01 | 2026020610 | Mats Zuccarello (LAK) anytime goal | +430 | fanduel | longshots | open |  |
+| 2026-12-27T02:01 | 2026020610 | Kevin Fiala (LAK) anytime goal | +300 | fanduel | longshots | open |  |
 | 2026-12-27T00:01 | 2026020605 | Anthony Beauvillier (WSH) anytime goal | +625 | fanduel | longshots | loss | -1.00 |
 | 2026-12-27T00:01 | 2026020605 | Denton Mateychuk (CBJ) anytime goal | +950 | draftkings | longshots | loss | -1.00 |
 | 2026-12-27T00:01 | 2026020605 | Valeri Nichushkin (CBJ) anytime goal | +380 | draftkings | longshots | loss | -1.00 |
@@ -93,5 +97,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-26 hidden picks: 6 open, 20 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+22 hidden picks: 2 open, 20 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
