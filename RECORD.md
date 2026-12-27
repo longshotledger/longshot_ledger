@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (227 events, head `9aa79f0468d08158`). Chain check: **OK**.
+Generated from `events.jsonl` (233 events, head `f5c2ffb2768b98e9`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 73 | 17-56-0 | +12.32 | +18.2% | 16 | 28 | 27 | 2 |
-| longshots | 44 | 6-38-0 | +3.50 | +8.8% | 16 | 28 | 21 | 0 |
+| all | 79 | 17-62-0 | +8.32 | +11.6% | 16 | 34 | 21 | 2 |
+| longshots | 50 | 6-44-0 | -0.50 | -1.1% | 16 | 34 | 15 | 0 |
 | public | 29 | 11-18-0 | +8.82 | +32.1% | 0 | 0 | 6 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -23,15 +23,15 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-26T23:51 | 2026_16_WAS_MIN | Kirk Cousins (MIN) anytime TD | +1500 | draftkings | public | open |  |
 | 2026-12-26T22:59 | 2026020608 | Ryan Hartman (MIN) anytime goal | +300 | draftkings | longshots | open |  |
 | 2026-12-26T22:59 | 2026020608 | Michael McCarron (MIN) anytime goal | +650 | draftkings | longshots | open |  |
-| 2026-12-26T22:59 | 2026020607 | Adam Wilsby (NSH) anytime goal | +1500 | draftkings | longshots | open |  |
-| 2026-12-26T22:59 | 2026020607 | Justin Faulk (DET) anytime goal | +800 | fanduel | longshots | open |  |
-| 2026-12-26T22:59 | 2026020607 | Simon Edvinsson (DET) anytime goal | +1300 | fanduel | longshots | open |  |
+| 2026-12-26T22:59 | 2026020607 | Adam Wilsby (NSH) anytime goal | +1500 | draftkings | longshots | loss | -0.50 |
+| 2026-12-26T22:59 | 2026020607 | Justin Faulk (DET) anytime goal | +800 | fanduel | longshots | loss | -1.00 |
+| 2026-12-26T22:59 | 2026020607 | Simon Edvinsson (DET) anytime goal | +1300 | fanduel | longshots | loss | -0.50 |
 | 2026-12-26T22:59 | 2026020606 | Sean Walker (CAR) anytime goal | +750 | draftkings | longshots | loss | -1.00 |
 | 2026-12-26T22:59 | 2026020606 | Elmer Soderblom (PIT) anytime goal | +1000 | fanduel | longshots | win | +5.00 |
 | 2026-12-26T22:59 | 2026020606 | K'Andre Miller (CAR) anytime goal | +1100 | draftkings | longshots | loss | -0.50 |
-| 2026-12-26T22:59 | 2026020602 | Mason Lohrei (BOS) anytime goal | +1000 | draftkings | longshots | open |  |
-| 2026-12-26T22:59 | 2026020602 | Emil Heineman (NYI) anytime goal | +340 | fanduel | longshots | open |  |
-| 2026-12-26T22:59 | 2026020602 | Logan Stanley (NYI) anytime goal | +2200 | draftkings | longshots | open |  |
+| 2026-12-26T22:59 | 2026020602 | Mason Lohrei (BOS) anytime goal | +1000 | draftkings | longshots | loss | -0.50 |
+| 2026-12-26T22:59 | 2026020602 | Emil Heineman (NYI) anytime goal | +340 | fanduel | longshots | loss | -1.00 |
+| 2026-12-26T22:59 | 2026020602 | Logan Stanley (NYI) anytime goal | +2200 | draftkings | longshots | loss | -0.50 |
 | 2026-12-26T21:58 | 2026020601 | Uvis Balinskis (FLA) anytime goal | +2500 | draftkings | longshots | loss | -0.50 |
 | 2026-12-26T21:58 | 2026020601 | Zemgus Girgensons (TBL) anytime goal | +1000 | fanduel | longshots | loss | -0.50 |
 | 2026-12-26T20:18 | 2026_16_CIN_IND | IND moneyline | +410 | fanduel | public | open |  |
