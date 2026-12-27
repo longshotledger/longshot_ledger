@@ -1,19 +1,22 @@
 # Record
 
-Generated from `events.jsonl` (214 events, head `20a1d1caa58c60d4`). Chain check: **OK**.
+Generated from `events.jsonl` (224 events, head `980d6a4f1bc38f68`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 70 | 16-54-0 | +8.82 | +13.5% | 16 | 25 | 24 | 2 |
-| longshots | 41 | 5-36-0 | +0.00 | +0.0% | 16 | 25 | 18 | 0 |
+| all | 70 | 16-54-0 | +8.82 | +13.5% | 16 | 25 | 30 | 2 |
+| longshots | 41 | 5-36-0 | +0.00 | +0.0% | 16 | 25 | 24 | 0 |
 | public | 29 | 11-18-0 | +8.82 | +32.1% | 0 | 0 | 6 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-27T00:01 | 2026020605 | Anthony Beauvillier (WSH) anytime goal | +625 | fanduel | longshots | open |  |
+| 2026-12-27T00:01 | 2026020605 | Denton Mateychuk (CBJ) anytime goal | +950 | draftkings | longshots | open |  |
+| 2026-12-27T00:01 | 2026020605 | Valeri Nichushkin (CBJ) anytime goal | +380 | draftkings | longshots | open |  |
 | 2026-12-26T23:51 | 2026_16_WAS_MIN | WAS moneyline | +285 | fanduel | public | open |  |
 | 2026-12-26T23:51 | 2026_16_WAS_MIN | Cody White over 0.5 receptions | +116 | fanduel | public | open |  |
 | 2026-12-26T23:51 | 2026_16_WAS_MIN | Rachaad White (WAS) anytime TD | +1000 | draftkings | public | open |  |
@@ -90,5 +93,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-23 hidden picks: 7 open, 16 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+26 hidden picks: 10 open, 16 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
