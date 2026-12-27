@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (199 events, head `cf1c391c77697346`). Chain check: **OK**.
+Generated from `events.jsonl` (211 events, head `f6c25e5df50db326`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -18,6 +18,17 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-26T23:51 | 2026_16_WAS_MIN | Cody White over 0.5 receptions | +116 | fanduel | public | open |  |
 | 2026-12-26T23:51 | 2026_16_WAS_MIN | Rachaad White (WAS) anytime TD | +1000 | draftkings | public | open |  |
 | 2026-12-26T23:51 | 2026_16_WAS_MIN | Kirk Cousins (MIN) anytime TD | +1500 | draftkings | public | open |  |
+| 2026-12-26T22:59 | 2026020608 | Ryan Hartman (MIN) anytime goal | +300 | draftkings | longshots | open |  |
+| 2026-12-26T22:59 | 2026020608 | Michael McCarron (MIN) anytime goal | +650 | draftkings | longshots | open |  |
+| 2026-12-26T22:59 | 2026020607 | Adam Wilsby (NSH) anytime goal | +1500 | draftkings | longshots | open |  |
+| 2026-12-26T22:59 | 2026020607 | Justin Faulk (DET) anytime goal | +800 | fanduel | longshots | open |  |
+| 2026-12-26T22:59 | 2026020607 | Simon Edvinsson (DET) anytime goal | +1300 | fanduel | longshots | open |  |
+| 2026-12-26T22:59 | 2026020606 | Sean Walker (CAR) anytime goal | +750 | draftkings | longshots | open |  |
+| 2026-12-26T22:59 | 2026020606 | Elmer Soderblom (PIT) anytime goal | +1000 | fanduel | longshots | open |  |
+| 2026-12-26T22:59 | 2026020606 | K'Andre Miller (CAR) anytime goal | +1100 | draftkings | longshots | open |  |
+| 2026-12-26T22:59 | 2026020602 | Mason Lohrei (BOS) anytime goal | +1000 | draftkings | longshots | open |  |
+| 2026-12-26T22:59 | 2026020602 | Emil Heineman (NYI) anytime goal | +340 | fanduel | longshots | open |  |
+| 2026-12-26T22:59 | 2026020602 | Logan Stanley (NYI) anytime goal | +2200 | draftkings | longshots | open |  |
 | 2026-12-26T21:58 | 2026020601 | Uvis Balinskis (FLA) anytime goal | +2500 | draftkings | longshots | open |  |
 | 2026-12-26T21:58 | 2026020601 | Zemgus Girgensons (TBL) anytime goal | +1000 | fanduel | longshots | open |  |
 | 2026-12-26T20:18 | 2026_16_CIN_IND | IND moneyline | +410 | fanduel | public | open |  |
@@ -79,5 +90,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-34 hidden picks: 19 open, 15 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+23 hidden picks: 8 open, 15 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
