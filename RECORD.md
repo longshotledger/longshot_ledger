@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (233 events, head `f5c2ffb2768b98e9`). Chain check: **OK**.
+Generated from `events.jsonl` (236 events, head `9fcf124aca2194fc`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 79 | 17-62-0 | +8.32 | +11.6% | 16 | 34 | 21 | 2 |
-| longshots | 50 | 6-44-0 | -0.50 | -1.1% | 16 | 34 | 15 | 0 |
+| all | 82 | 17-65-0 | +5.32 | +7.1% | 17 | 36 | 18 | 2 |
+| longshots | 53 | 6-47-0 | -3.50 | -7.4% | 17 | 36 | 12 | 0 |
 | public | 29 | 11-18-0 | +8.82 | +32.1% | 0 | 0 | 6 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -21,8 +21,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-26T23:51 | 2026_16_WAS_MIN | Cody White over 0.5 receptions | +116 | fanduel | public | open |  |
 | 2026-12-26T23:51 | 2026_16_WAS_MIN | Rachaad White (WAS) anytime TD | +1000 | draftkings | public | open |  |
 | 2026-12-26T23:51 | 2026_16_WAS_MIN | Kirk Cousins (MIN) anytime TD | +1500 | draftkings | public | open |  |
-| 2026-12-26T22:59 | 2026020608 | Ryan Hartman (MIN) anytime goal | +300 | draftkings | longshots | open |  |
-| 2026-12-26T22:59 | 2026020608 | Michael McCarron (MIN) anytime goal | +650 | draftkings | longshots | open |  |
+| 2026-12-26T22:59 | 2026020608 | Ryan Hartman (MIN) anytime goal | +300 | draftkings | longshots | loss | -1.00 |
+| 2026-12-26T22:59 | 2026020608 | Michael McCarron (MIN) anytime goal | +650 | draftkings | longshots | loss | -1.00 |
 | 2026-12-26T22:59 | 2026020607 | Adam Wilsby (NSH) anytime goal | +1500 | draftkings | longshots | loss | -0.50 |
 | 2026-12-26T22:59 | 2026020607 | Justin Faulk (DET) anytime goal | +800 | fanduel | longshots | loss | -1.00 |
 | 2026-12-26T22:59 | 2026020607 | Simon Edvinsson (DET) anytime goal | +1300 | fanduel | longshots | loss | -0.50 |
@@ -93,5 +93,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-26 hidden picks: 10 open, 16 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+26 hidden picks: 9 open, 17 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
