@@ -1,14 +1,14 @@
 # Record
 
-Generated from `events.jsonl` (258 events, head `b73b7be19b6202a1`). Chain check: **OK**.
+Generated from `events.jsonl` (259 events, head `2d31e1218cae7d76`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 99 | 21-78-0 | +8.33 | +9.3% | 22 | 43 | 1 | 2 |
+| all | 100 | 21-79-0 | +7.33 | +8.1% | 22 | 43 | 0 | 2 |
 | longshots | 65 | 7-58-0 | -10.50 | -17.9% | 22 | 43 | 0 | 0 |
-| public | 34 | 14-20-0 | +18.83 | +59.8% | 0 | 0 | 1 | 2 |
+| public | 35 | 14-21-0 | +17.83 | +54.9% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
 
@@ -39,7 +39,7 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-26T21:58 | 2026020601 | Uvis Balinskis (FLA) anytime goal | +2500 | draftkings | longshots | loss | -0.50 |
 | 2026-12-26T21:58 | 2026020601 | Zemgus Girgensons (TBL) anytime goal | +1000 | fanduel | longshots | loss | -0.50 |
 | 2026-12-26T20:18 | 2026_16_CIN_IND | IND moneyline | +410 | fanduel | public | loss | -1.00 |
-| 2026-12-26T20:18 | 2026_16_CIN_IND | Andrei Iosivas over 1.5 receptions | +168 | fanduel | public | open |  |
+| 2026-12-26T20:18 | 2026_16_CIN_IND | Andrei Iosivas over 1.5 receptions | +168 | fanduel | public | loss | -1.00 |
 | 2026-12-26T00:25 | 2026_16_LAR_SEA | LAR moneyline | +176 | fanduel | public | loss | -1.00 |
 | 2026-12-26T00:25 | 2026_16_LAR_SEA | AJ Barner over 2.5 receptions | +109 | pinnacle | public | win | +1.09 |
 | 2026-12-25T16:51 | 2026_16_BUF_DEN | DEN moneyline | +154 | pinnacle | public | loss | -1.00 |
