@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (315 events, head `5b614dbdaacc89d2`). Chain check: **OK**.
+Generated from `events.jsonl` (319 events, head `d0b4ecf249809a72`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -16,6 +16,9 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 |---|---|---|---|---|---|---|---|
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | DAL moneyline | +154 | fanduel | public | open |  |
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | Josh Cameron over 1.5 receptions | -107 | pinnacle | public | open |  |
+| 2026-12-27T22:59 | 2026020617 | Fabian Zetterlund (OTT) anytime goal | +600 | draftkings | longshots | open |  |
+| 2026-12-27T22:59 | 2026020617 | Emil Heineman (NYI) anytime goal | +440 | fanduel | longshots | open |  |
+| 2026-12-27T22:59 | 2026020615 | Thomas Harley (DAL) anytime goal | +750 | draftkings | longshots | open |  |
 | 2026-12-27T21:59 | 2026020613 | Jake Walman (EDM) anytime goal | +1600 | draftkings | longshots | open |  |
 | 2026-12-27T21:59 | 2026020613 | Denton Mateychuk (CBJ) anytime goal | +1100 | fanduel | longshots | open |  |
 | 2026-12-27T20:59 | 2026020614 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | loss | -1.00 |
@@ -125,5 +128,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-34 hidden picks: 11 open, 23 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+31 hidden picks: 8 open, 23 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
