@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (322 events, head `f0976ee6958bfa65`). Chain check: **OK**.
+Generated from `events.jsonl` (326 events, head `7af174ae44009d80`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,9 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-27T23:59 | 2026020618 | Pavel Mintyukov (ANA) anytime goal | +1600 | draftkings | longshots | open |  |
+| 2026-12-27T23:59 | 2026020618 | T.J. Hughes (COL) anytime goal | +425 | draftkings | longshots | open |  |
+| 2026-12-27T23:59 | 2026020618 | Stian Solberg (ANA) anytime goal | +1000 | fanduel | longshots | open |  |
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | DAL moneyline | +154 | fanduel | public | open |  |
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | Josh Cameron over 1.5 receptions | -107 | pinnacle | public | open |  |
 | 2026-12-27T22:59 | 2026020617 | Fabian Zetterlund (OTT) anytime goal | +600 | draftkings | longshots | open |  |
@@ -128,5 +131,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-31 hidden picks: 7 open, 24 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+28 hidden picks: 4 open, 24 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
