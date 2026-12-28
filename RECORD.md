@@ -1,22 +1,22 @@
 # Record
 
-Generated from `events.jsonl` (333 events, head `2b82c814d410e54b`). Chain check: **OK**.
+Generated from `events.jsonl` (336 events, head `cea651fb840ff71d`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 116 | 23-93-0 | +6.58 | +6.2% | 28 | 53 | 24 | 2 |
-| longshots | 81 | 9-72-0 | -11.25 | -15.3% | 28 | 53 | 3 | 0 |
+| all | 119 | 23-96-0 | +4.58 | +4.2% | 28 | 56 | 21 | 2 |
+| longshots | 84 | 9-75-0 | -13.25 | -17.5% | 28 | 56 | 0 | 0 |
 | public | 35 | 14-21-0 | +17.83 | +54.9% | 0 | 0 | 21 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
-| 2026-12-27T23:59 | 2026020618 | Pavel Mintyukov (ANA) anytime goal | +1600 | draftkings | longshots | open |  |
-| 2026-12-27T23:59 | 2026020618 | T.J. Hughes (COL) anytime goal | +425 | draftkings | longshots | open |  |
-| 2026-12-27T23:59 | 2026020618 | Stian Solberg (ANA) anytime goal | +1000 | fanduel | longshots | open |  |
+| 2026-12-27T23:59 | 2026020618 | Pavel Mintyukov (ANA) anytime goal | +1600 | draftkings | longshots | loss | -0.50 |
+| 2026-12-27T23:59 | 2026020618 | T.J. Hughes (COL) anytime goal | +425 | draftkings | longshots | loss | -1.00 |
+| 2026-12-27T23:59 | 2026020618 | Stian Solberg (ANA) anytime goal | +1000 | fanduel | longshots | loss | -0.50 |
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | DAL moneyline | +154 | fanduel | public | open |  |
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | Josh Cameron over 1.5 receptions | -107 | pinnacle | public | open |  |
 | 2026-12-27T22:59 | 2026020617 | Fabian Zetterlund (OTT) anytime goal | +600 | draftkings | longshots | loss | -1.00 |
