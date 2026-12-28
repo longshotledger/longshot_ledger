@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (312 events, head `5c2b53a98ad43ee3`). Chain check: **OK**.
+Generated from `events.jsonl` (315 events, head `5b614dbdaacc89d2`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 103 | 21-82-0 | +4.33 | +4.6% | 22 | 46 | 37 | 2 |
-| longshots | 68 | 7-61-0 | -13.50 | -21.9% | 22 | 46 | 16 | 0 |
+| all | 106 | 22-84-0 | +7.83 | +8.1% | 23 | 48 | 34 | 2 |
+| longshots | 71 | 8-63-0 | -10.00 | -15.5% | 23 | 48 | 13 | 0 |
 | public | 35 | 14-21-0 | +17.83 | +54.9% | 0 | 0 | 21 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -18,8 +18,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | Josh Cameron over 1.5 receptions | -107 | pinnacle | public | open |  |
 | 2026-12-27T21:59 | 2026020613 | Jake Walman (EDM) anytime goal | +1600 | draftkings | longshots | open |  |
 | 2026-12-27T21:59 | 2026020613 | Denton Mateychuk (CBJ) anytime goal | +1100 | fanduel | longshots | open |  |
-| 2026-12-27T20:59 | 2026020614 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | open |  |
-| 2026-12-27T20:59 | 2026020614 | Pius Suter (STL) anytime goal | +550 | draftkings | longshots | open |  |
+| 2026-12-27T20:59 | 2026020614 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | loss | -1.00 |
+| 2026-12-27T20:59 | 2026020614 | Pius Suter (STL) anytime goal | +550 | draftkings | longshots | win | +5.50 |
 | 2026-12-27T20:06 | 2026_16_SF_KC | SF -2.5 | -102 | pinnacle | public | open |  |
 | 2026-12-27T20:06 | 2026_16_SF_KC | Xavier Worthy over 1.5 receptions | +130 | fanduel | public | open |  |
 | 2026-12-27T20:06 | 2026_16_SF_KC | Andrew Armstrong (KC) anytime TD | +2800 | draftkings | public | open |  |
@@ -125,5 +125,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-34 hidden picks: 12 open, 22 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+34 hidden picks: 11 open, 23 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
