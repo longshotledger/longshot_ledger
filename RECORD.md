@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (328 events, head `0897f19752736adc`). Chain check: **OK**.
+Generated from `events.jsonl` (333 events, head `2b82c814d410e54b`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 111 | 22-89-0 | +4.33 | +4.3% | 25 | 51 | 29 | 2 |
-| longshots | 76 | 8-68-0 | -13.50 | -19.7% | 25 | 51 | 8 | 0 |
+| all | 116 | 23-93-0 | +6.58 | +6.2% | 28 | 53 | 24 | 2 |
+| longshots | 81 | 9-72-0 | -11.25 | -15.3% | 28 | 53 | 3 | 0 |
 | public | 35 | 14-21-0 | +17.83 | +54.9% | 0 | 0 | 21 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -19,8 +19,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-27T23:59 | 2026020618 | Stian Solberg (ANA) anytime goal | +1000 | fanduel | longshots | open |  |
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | DAL moneyline | +154 | fanduel | public | open |  |
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | Josh Cameron over 1.5 receptions | -107 | pinnacle | public | open |  |
-| 2026-12-27T22:59 | 2026020617 | Fabian Zetterlund (OTT) anytime goal | +600 | draftkings | longshots | open |  |
-| 2026-12-27T22:59 | 2026020617 | Emil Heineman (NYI) anytime goal | +440 | fanduel | longshots | open |  |
+| 2026-12-27T22:59 | 2026020617 | Fabian Zetterlund (OTT) anytime goal | +600 | draftkings | longshots | loss | -1.00 |
+| 2026-12-27T22:59 | 2026020617 | Emil Heineman (NYI) anytime goal | +440 | fanduel | longshots | loss | -1.00 |
 | 2026-12-27T22:59 | 2026020615 | Thomas Harley (DAL) anytime goal | +750 | draftkings | longshots | loss | -1.00 |
 | 2026-12-27T21:59 | 2026020613 | Jake Walman (EDM) anytime goal | +1600 | draftkings | longshots | loss | -0.50 |
 | 2026-12-27T21:59 | 2026020613 | Denton Mateychuk (CBJ) anytime goal | +1100 | fanduel | longshots | loss | -0.50 |
@@ -131,5 +131,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-28 hidden picks: 3 open, 25 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+28 hidden picks: 0 open, 28 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
