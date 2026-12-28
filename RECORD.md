@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (356 events, head `37ce659491d606e2`). Chain check: **OK**.
+Generated from `events.jsonl` (359 events, head `349d7cdf62906cc3`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-28T18:01 | 2026020619 | Michael McCarron (MIN) anytime goal | +750 | draftkings | longshots | open |  |
+| 2026-12-28T18:01 | 2026020619 | Ryan Hartman (MIN) anytime goal | +370 | draftkings | longshots | open |  |
 | 2026-12-27T23:59 | 2026020618 | Pavel Mintyukov (ANA) anytime goal | +1600 | draftkings | longshots | loss | -0.50 |
 | 2026-12-27T23:59 | 2026020618 | T.J. Hughes (COL) anytime goal | +425 | draftkings | longshots | loss | -1.00 |
 | 2026-12-27T23:59 | 2026020618 | Stian Solberg (ANA) anytime goal | +1000 | fanduel | longshots | loss | -0.50 |
@@ -131,5 +133,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-31 hidden picks: 3 open, 28 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+29 hidden picks: 1 open, 28 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
