@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (319 events, head `d0b4ecf249809a72`). Chain check: **OK**.
+Generated from `events.jsonl` (322 events, head `f0976ee6958bfa65`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 106 | 22-84-0 | +7.83 | +8.1% | 23 | 48 | 34 | 2 |
-| longshots | 71 | 8-63-0 | -10.00 | -15.5% | 23 | 48 | 13 | 0 |
+| all | 109 | 22-87-0 | +5.83 | +5.9% | 24 | 50 | 31 | 2 |
+| longshots | 74 | 8-66-0 | -12.00 | -18.1% | 24 | 50 | 10 | 0 |
 | public | 35 | 14-21-0 | +17.83 | +54.9% | 0 | 0 | 21 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -19,8 +19,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-27T22:59 | 2026020617 | Fabian Zetterlund (OTT) anytime goal | +600 | draftkings | longshots | open |  |
 | 2026-12-27T22:59 | 2026020617 | Emil Heineman (NYI) anytime goal | +440 | fanduel | longshots | open |  |
 | 2026-12-27T22:59 | 2026020615 | Thomas Harley (DAL) anytime goal | +750 | draftkings | longshots | open |  |
-| 2026-12-27T21:59 | 2026020613 | Jake Walman (EDM) anytime goal | +1600 | draftkings | longshots | open |  |
-| 2026-12-27T21:59 | 2026020613 | Denton Mateychuk (CBJ) anytime goal | +1100 | fanduel | longshots | open |  |
+| 2026-12-27T21:59 | 2026020613 | Jake Walman (EDM) anytime goal | +1600 | draftkings | longshots | loss | -0.50 |
+| 2026-12-27T21:59 | 2026020613 | Denton Mateychuk (CBJ) anytime goal | +1100 | fanduel | longshots | loss | -0.50 |
 | 2026-12-27T20:59 | 2026020614 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | loss | -1.00 |
 | 2026-12-27T20:59 | 2026020614 | Pius Suter (STL) anytime goal | +550 | draftkings | longshots | win | +5.50 |
 | 2026-12-27T20:06 | 2026_16_SF_KC | SF -2.5 | -102 | pinnacle | public | open |  |
@@ -128,5 +128,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-31 hidden picks: 8 open, 23 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+31 hidden picks: 7 open, 24 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
