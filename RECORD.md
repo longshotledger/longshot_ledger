@@ -1,14 +1,14 @@
 # Record
 
-Generated from `events.jsonl` (362 events, head `43d7f7f399a36bf5`). Chain check: **OK**.
+Generated from `events.jsonl` (366 events, head `770dbe4e2d6d9bfe`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 139 | 25-113-1 | -0.85 | -0.7% | 29 | 58 | 4 | 2 |
+| all | 143 | 25-117-1 | -3.35 | -2.6% | 29 | 58 | 0 | 2 |
 | longshots | 87 | 9-78-0 | -16.25 | -20.7% | 29 | 58 | 0 | 0 |
-| public | 52 | 16-35-1 | +15.40 | +32.1% | 0 | 0 | 4 | 2 |
+| public | 56 | 16-39-1 | +12.90 | +25.5% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
 
@@ -20,7 +20,7 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-27T23:59 | 2026020618 | T.J. Hughes (COL) anytime goal | +425 | draftkings | longshots | loss | -1.00 |
 | 2026-12-27T23:59 | 2026020618 | Stian Solberg (ANA) anytime goal | +1000 | fanduel | longshots | loss | -0.50 |
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | DAL moneyline | +154 | fanduel | public | loss | -1.00 |
-| 2026-12-27T23:54 | 2026_16_JAX_DAL | Josh Cameron over 1.5 receptions | -107 | pinnacle | public | open |  |
+| 2026-12-27T23:54 | 2026_16_JAX_DAL | Josh Cameron over 1.5 receptions | -107 | pinnacle | public | loss | -1.00 |
 | 2026-12-27T22:59 | 2026020617 | Fabian Zetterlund (OTT) anytime goal | +600 | draftkings | longshots | loss | -1.00 |
 | 2026-12-27T22:59 | 2026020617 | Emil Heineman (NYI) anytime goal | +440 | fanduel | longshots | loss | -1.00 |
 | 2026-12-27T22:59 | 2026020615 | Thomas Harley (DAL) anytime goal | +750 | draftkings | longshots | loss | -1.00 |
@@ -30,7 +30,7 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-27T20:59 | 2026020614 | Pius Suter (STL) anytime goal | +550 | draftkings | longshots | win | +5.50 |
 | 2026-12-27T20:06 | 2026_16_SF_KC | SF -2.5 | -102 | pinnacle | public | loss | -1.50 |
 | 2026-12-27T20:06 | 2026_16_SF_KC | Xavier Worthy over 1.5 receptions | +130 | fanduel | public | loss | -1.00 |
-| 2026-12-27T20:06 | 2026_16_SF_KC | Andrew Armstrong (KC) anytime TD | +2800 | draftkings | public | open |  |
+| 2026-12-27T20:06 | 2026_16_SF_KC | Andrew Armstrong (KC) anytime TD | +2800 | draftkings | public | loss | -0.50 |
 | 2026-12-27T20:06 | 2026_16_TEN_LV | TEN moneyline | +133 | pinnacle | public | loss | -1.00 |
 | 2026-12-27T20:06 | 2026_16_TEN_LV | Brock Bowers under 6.5 receptions | -114 | fanduel | public | loss | -1.00 |
 | 2026-12-27T18:58 | 2026020612 | Alex Bump (PHI) anytime goal | +500 | draftkings | longshots | loss | -1.00 |
@@ -39,12 +39,12 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-27T17:23 | 2026_16_NE_NYJ | Isaiah Williams (NYJ) anytime TD | +1900 | fanduel | public | win | +9.50 |
 | 2026-12-27T17:23 | 2026_16_LAC_MIA | MIA moneyline | +192 | pinnacle | public | loss | -1.00 |
 | 2026-12-27T17:23 | 2026_16_LAC_MIA | Ladd McConkey under 4.5 receptions | +111 | pinnacle | public | loss | -1.00 |
-| 2026-12-27T17:23 | 2026_16_LAC_MIA | Kimani Vidal (LAC) anytime TD | +1100 | fanduel | public | open |  |
+| 2026-12-27T17:23 | 2026_16_LAC_MIA | Kimani Vidal (LAC) anytime TD | +1100 | fanduel | public | loss | -0.50 |
 | 2026-12-27T17:23 | 2026_16_CLE_BAL | BAL -3 | -105 | fanduel | public | push | +0.00 |
 | 2026-12-27T17:23 | 2026_16_CLE_BAL | Elijah Sarratt under 1.5 receptions | -176 | draftkings | public | win | +0.57 |
 | 2026-12-27T17:23 | 2026_16_CAR_PIT | Michael Pittman Jr. (PIT) anytime TD | +1000 | fanduel | public | loss | -0.50 |
 | 2026-12-27T17:23 | 2026_16_ARI_NO | Jordyn Tyson under 3.5 receptions | -108 | fanduel | public | loss | -1.00 |
-| 2026-12-27T17:23 | 2026_16_ARI_NO | Hunter Long (ARI) anytime TD | +2800 | draftkings | public | open |  |
+| 2026-12-27T17:23 | 2026_16_ARI_NO | Hunter Long (ARI) anytime TD | +2800 | draftkings | public | loss | -0.50 |
 | 2026-12-27T17:01 | 2026_16_ARI_NO | ARI moneyline | +300 | fanduel | public | loss | -1.00 |
 | 2026-12-27T17:01 | 2026_16_NE_NYJ | Omar Cooper Jr. under 2.5 receptions | -123 | draftkings | public | loss | -1.00 |
 | 2026-12-27T17:01 | 2026_16_CAR_PIT | Roman Wilson (PIT) anytime TD | +1100 | fanduel | public | loss | -0.50 |
