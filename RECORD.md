@@ -1,19 +1,22 @@
 # Record
 
-Generated from `events.jsonl` (378 events, head `ef197fed098a5866`). Chain check: **OK**.
+Generated from `events.jsonl` (381 events, head `e4d82ece5d31ea45`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 143 | 25-117-1 | -3.35 | -2.6% | 29 | 58 | 12 | 2 |
+| all | 143 | 25-117-1 | -3.35 | -2.6% | 29 | 58 | 15 | 2 |
 | longshots | 87 | 9-78-0 | -16.25 | -20.7% | 29 | 58 | 12 | 0 |
-| public | 56 | 16-39-1 | +12.90 | +25.5% | 0 | 0 | 0 | 2 |
+| public | 56 | 16-39-1 | +12.90 | +25.5% | 0 | 0 | 3 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-28T23:57 | 2026_16_NYG_DET | DET -7.5 | +104 | pinnacle | public | open |  |
+| 2026-12-28T23:57 | 2026_16_NYG_DET | Malik Nabers under 6.5 receptions | -139 | draftkings | public | open |  |
+| 2026-12-28T23:57 | 2026_16_NYG_DET | Devin Singletary (NYG) anytime TD | +2500 | draftkings | public | open |  |
 | 2026-12-28T18:01 | 2026020619 | Michael McCarron (MIN) anytime goal | +750 | draftkings | longshots | loss | -1.00 |
 | 2026-12-28T18:01 | 2026020619 | Ryan Hartman (MIN) anytime goal | +370 | draftkings | longshots | loss | -1.00 |
 | 2026-12-27T23:59 | 2026020618 | Pavel Mintyukov (ANA) anytime goal | +1600 | draftkings | longshots | loss | -0.50 |
