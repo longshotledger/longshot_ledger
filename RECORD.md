@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (309 events, head `757f0accf019c2d6`). Chain check: **OK**.
+Generated from `events.jsonl` (312 events, head `5c2b53a98ad43ee3`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -16,6 +16,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 |---|---|---|---|---|---|---|---|
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | DAL moneyline | +154 | fanduel | public | open |  |
 | 2026-12-27T23:54 | 2026_16_JAX_DAL | Josh Cameron over 1.5 receptions | -107 | pinnacle | public | open |  |
+| 2026-12-27T21:59 | 2026020613 | Jake Walman (EDM) anytime goal | +1600 | draftkings | longshots | open |  |
+| 2026-12-27T21:59 | 2026020613 | Denton Mateychuk (CBJ) anytime goal | +1100 | fanduel | longshots | open |  |
 | 2026-12-27T20:59 | 2026020614 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | open |  |
 | 2026-12-27T20:59 | 2026020614 | Pius Suter (STL) anytime goal | +550 | draftkings | longshots | open |  |
 | 2026-12-27T20:06 | 2026_16_SF_KC | SF -2.5 | -102 | pinnacle | public | open |  |
@@ -123,5 +125,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-36 hidden picks: 14 open, 22 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+34 hidden picks: 12 open, 22 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
