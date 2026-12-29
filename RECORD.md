@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (394 events, head `c729713a873254f3`). Chain check: **OK**.
+Generated from `events.jsonl` (397 events, head `ae2f8d47c3b14b7c`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 149 | 26-122-1 | -1.85 | -1.4% | 32 | 61 | 9 | 2 |
-| longshots | 93 | 10-83-0 | -14.75 | -17.7% | 32 | 61 | 6 | 0 |
+| all | 152 | 27-124-1 | +0.65 | +0.5% | 34 | 62 | 6 | 2 |
+| longshots | 96 | 11-85-0 | -12.25 | -14.2% | 34 | 62 | 3 | 0 |
 | public | 56 | 16-39-1 | +12.90 | +25.5% | 0 | 0 | 3 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -22,7 +22,7 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-28T23:01 | 2026020622 | Jake Walman (EDM) anytime goal | +2000 | draftkings | longshots | loss | -0.50 |
 | 2026-12-28T23:01 | 2026020621 | Seth Jones (FLA) anytime goal | +550 | draftkings | longshots | open |  |
 | 2026-12-28T23:01 | 2026020621 | Uvis Balinskis (FLA) anytime goal | +2000 | draftkings | longshots | open |  |
-| 2026-12-28T23:01 | 2026020620 | Justin Danforth (BUF) anytime goal | +1000 | draftkings | longshots | open |  |
+| 2026-12-28T23:01 | 2026020620 | Justin Danforth (BUF) anytime goal | +1000 | draftkings | longshots | loss | -0.50 |
 | 2026-12-28T18:01 | 2026020619 | Michael McCarron (MIN) anytime goal | +750 | draftkings | longshots | loss | -1.00 |
 | 2026-12-28T18:01 | 2026020619 | Ryan Hartman (MIN) anytime goal | +370 | draftkings | longshots | loss | -1.00 |
 | 2026-12-27T23:59 | 2026020618 | Pavel Mintyukov (ANA) anytime goal | +1600 | draftkings | longshots | loss | -0.50 |
@@ -142,5 +142,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-35 hidden picks: 3 open, 32 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+35 hidden picks: 1 open, 34 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
