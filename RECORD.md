@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (381 events, head `e4d82ece5d31ea45`). Chain check: **OK**.
+Generated from `events.jsonl` (388 events, head `67e982edf35f3d04`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -17,6 +17,12 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-28T23:57 | 2026_16_NYG_DET | DET -7.5 | +104 | pinnacle | public | open |  |
 | 2026-12-28T23:57 | 2026_16_NYG_DET | Malik Nabers under 6.5 receptions | -139 | draftkings | public | open |  |
 | 2026-12-28T23:57 | 2026_16_NYG_DET | Devin Singletary (NYG) anytime TD | +2500 | draftkings | public | open |  |
+| 2026-12-28T23:01 | 2026020623 | K'Andre Miller (CAR) anytime goal | +1100 | draftkings | longshots | open |  |
+| 2026-12-28T23:01 | 2026020623 | Sean Walker (CAR) anytime goal | +950 | draftkings | longshots | open |  |
+| 2026-12-28T23:01 | 2026020622 | Jake Walman (EDM) anytime goal | +2000 | draftkings | longshots | open |  |
+| 2026-12-28T23:01 | 2026020621 | Seth Jones (FLA) anytime goal | +550 | draftkings | longshots | open |  |
+| 2026-12-28T23:01 | 2026020621 | Uvis Balinskis (FLA) anytime goal | +2000 | draftkings | longshots | open |  |
+| 2026-12-28T23:01 | 2026020620 | Justin Danforth (BUF) anytime goal | +1000 | draftkings | longshots | open |  |
 | 2026-12-28T18:01 | 2026020619 | Michael McCarron (MIN) anytime goal | +750 | draftkings | longshots | loss | -1.00 |
 | 2026-12-28T18:01 | 2026020619 | Ryan Hartman (MIN) anytime goal | +370 | draftkings | longshots | loss | -1.00 |
 | 2026-12-27T23:59 | 2026020618 | Pavel Mintyukov (ANA) anytime goal | +1600 | draftkings | longshots | loss | -0.50 |
@@ -136,5 +142,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-41 hidden picks: 12 open, 29 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+35 hidden picks: 6 open, 29 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
