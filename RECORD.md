@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (468 events, head `8cb5f9630754901c`). Chain check: **OK**.
+Generated from `events.jsonl` (471 events, head `9237804efc263ae8`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 172 | 30-141-1 | -4.63 | -3.0% | 40 | 73 | 18 | 2 |
-| longshots | 113 | 13-100-0 | -16.25 | -16.2% | 40 | 73 | 18 | 0 |
+| all | 175 | 31-143-1 | +2.37 | +1.5% | 41 | 75 | 15 | 2 |
+| longshots | 116 | 14-102-0 | -9.25 | -9.0% | 41 | 75 | 15 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -19,8 +19,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-30T01:02 | 2026020633 | Aleksanteri Kaskimaki (STL) anytime goal | +750 | draftkings | longshots | open |  |
 | 2026-12-30T00:02 | 2026020632 | Zayne Parekh (CGY) anytime goal | +700 | fanduel | longshots | open |  |
 | 2026-12-30T00:02 | 2026020632 | Ty Dellandrea (SJS) anytime goal | +1800 | draftkings | longshots | open |  |
-| 2026-12-30T00:02 | 2026020631 | Alex Vlasic (CHI) anytime goal | +2500 | draftkings | longshots | open |  |
-| 2026-12-30T00:02 | 2026020631 | Jonas Rondbjerg (VGK) anytime goal | +1700 | draftkings | longshots | open |  |
+| 2026-12-30T00:02 | 2026020631 | Alex Vlasic (CHI) anytime goal | +2500 | draftkings | longshots | loss | -0.50 |
+| 2026-12-30T00:02 | 2026020631 | Jonas Rondbjerg (VGK) anytime goal | +1700 | draftkings | longshots | win | +8.50 |
 | 2026-12-29T23:02 | 2026020630 | Kris Letang (PIT) anytime goal | +1400 | draftkings | longshots | loss | -0.50 |
 | 2026-12-29T23:02 | 2026020629 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | loss | -1.00 |
 | 2026-12-29T23:02 | 2026020629 | Marco Kasper (DET) anytime goal | +500 | draftkings | longshots | loss | -1.00 |
@@ -158,5 +158,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-51 hidden picks: 11 open, 40 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+51 hidden picks: 10 open, 41 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
