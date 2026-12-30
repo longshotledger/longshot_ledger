@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (483 events, head `57b24915cda1501d`). Chain check: **OK**.
+Generated from `events.jsonl` (486 events, head `6c0c2c0ddb598e61`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 181 | 32-148-1 | +2.07 | +1.3% | 43 | 79 | 9 | 2 |
-| longshots | 122 | 15-107-0 | -9.55 | -8.8% | 43 | 79 | 9 | 0 |
+| all | 184 | 33-150-1 | +6.32 | +3.8% | 45 | 80 | 6 | 2 |
+| longshots | 125 | 16-109-0 | -5.30 | -4.8% | 45 | 80 | 6 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -20,7 +20,7 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-30T01:43 | 2026020635 | Ryan Winterton (SEA) anytime goal | +700 | fanduel | longshots | open |  |
 | 2026-12-30T01:02 | 2026020634 | Arseny Gritsyuk (NJD) anytime goal | +310 | fanduel | longshots | loss | -1.00 |
 | 2026-12-30T01:02 | 2026020634 | Anthony Mantha (NJD) anytime goal | +550 | draftkings | longshots | loss | -1.00 |
-| 2026-12-30T01:02 | 2026020633 | Aleksanteri Kaskimaki (STL) anytime goal | +750 | draftkings | longshots | open |  |
+| 2026-12-30T01:02 | 2026020633 | Aleksanteri Kaskimaki (STL) anytime goal | +750 | draftkings | longshots | loss | -1.00 |
 | 2026-12-30T00:02 | 2026020632 | Zayne Parekh (CGY) anytime goal | +700 | fanduel | longshots | loss | -1.00 |
 | 2026-12-30T00:02 | 2026020632 | Ty Dellandrea (SJS) anytime goal | +1800 | draftkings | longshots | loss | -0.50 |
 | 2026-12-30T00:02 | 2026020631 | Alex Vlasic (CHI) anytime goal | +2500 | draftkings | longshots | loss | -0.50 |
@@ -162,5 +162,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-47 hidden picks: 4 open, 43 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+47 hidden picks: 2 open, 45 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
