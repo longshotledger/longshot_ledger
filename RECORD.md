@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (492 events, head `647059e1a1179628`). Chain check: **OK**.
+Generated from `events.jsonl` (495 events, head `3ca2107903d33e5e`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 190 | 34-155-1 | +7.82 | +4.6% | 47 | 84 | 0 | 2 |
-| longshots | 131 | 17-114-0 | -3.80 | -3.3% | 47 | 84 | 0 | 0 |
+| all | 190 | 34-155-1 | +7.82 | +4.6% | 47 | 84 | 3 | 2 |
+| longshots | 131 | 17-114-0 | -3.80 | -3.3% | 47 | 84 | 3 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -162,5 +162,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-47 hidden picks: 0 open, 47 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+50 hidden picks: 3 open, 47 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
