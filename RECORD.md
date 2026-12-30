@@ -1,19 +1,23 @@
 # Record
 
-Generated from `events.jsonl` (442 events, head `2d65b65fd9feb8b4`). Chain check: **OK**.
+Generated from `events.jsonl` (450 events, head `fde8f388b88c44bd`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 158 | 29-128-1 | +1.87 | +1.3% | 35 | 64 | 29 | 2 |
-| longshots | 99 | 12-87-0 | -9.75 | -11.0% | 35 | 64 | 29 | 0 |
+| all | 158 | 29-128-1 | +1.87 | +1.3% | 35 | 64 | 32 | 2 |
+| longshots | 99 | 12-87-0 | -9.75 | -11.0% | 35 | 64 | 32 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-30T00:02 | 2026020632 | Zayne Parekh (CGY) anytime goal | +700 | fanduel | longshots | open |  |
+| 2026-12-30T00:02 | 2026020632 | Ty Dellandrea (SJS) anytime goal | +1800 | draftkings | longshots | open |  |
+| 2026-12-30T00:02 | 2026020631 | Alex Vlasic (CHI) anytime goal | +2500 | draftkings | longshots | open |  |
+| 2026-12-30T00:02 | 2026020631 | Jonas Rondbjerg (VGK) anytime goal | +1700 | draftkings | longshots | open |  |
 | 2026-12-29T23:02 | 2026020630 | Kris Letang (PIT) anytime goal | +1400 | draftkings | longshots | open |  |
 | 2026-12-29T23:02 | 2026020629 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | open |  |
 | 2026-12-29T23:02 | 2026020629 | Marco Kasper (DET) anytime goal | +500 | draftkings | longshots | open |  |
@@ -151,5 +155,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-55 hidden picks: 20 open, 35 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+54 hidden picks: 19 open, 35 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
