@@ -1,22 +1,22 @@
 # Record
 
-Generated from `events.jsonl` (505 events, head `18c743e955e1313f`). Chain check: **OK**.
+Generated from `events.jsonl` (508 events, head `f8f44451ed035d22`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 190 | 34-155-1 | +7.82 | +4.6% | 47 | 84 | 9 | 2 |
-| longshots | 131 | 17-114-0 | -3.80 | -3.3% | 47 | 84 | 9 | 0 |
+| all | 193 | 35-157-1 | +9.62 | +5.6% | 47 | 87 | 6 | 2 |
+| longshots | 134 | 18-116-0 | -2.00 | -1.7% | 47 | 87 | 6 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
-| 2026-12-30T19:58 | 2026020637 | Tom Wilson (WSH) anytime goal | +340 | draftkings | longshots | open |  |
-| 2026-12-30T19:58 | 2026020637 | Aliaksei Protas (WSH) anytime goal | +380 | fanduel | longshots | open |  |
-| 2026-12-30T19:58 | 2026020637 | Alex Ovechkin (WSH) anytime goal | +420 | fanduel | longshots | open |  |
+| 2026-12-30T19:58 | 2026020637 | Tom Wilson (WSH) anytime goal | +340 | draftkings | longshots | loss | -1.00 |
+| 2026-12-30T19:58 | 2026020637 | Aliaksei Protas (WSH) anytime goal | +380 | fanduel | longshots | win | +3.80 |
+| 2026-12-30T19:58 | 2026020637 | Alex Ovechkin (WSH) anytime goal | +420 | fanduel | longshots | loss | -1.00 |
 | 2026-12-30T02:03 | 2026020636 | Tristan Luneau (ANA) anytime goal | +1000 | draftkings | longshots | loss | -0.50 |
 | 2026-12-30T02:03 | 2026020636 | Stian Solberg (ANA) anytime goal | +850 | fanduel | longshots | loss | -1.00 |
 | 2026-12-30T01:43 | 2026020635 | Cam York (PHI) anytime goal | +1500 | fanduel | longshots | loss | -0.50 |
