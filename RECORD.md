@@ -1,19 +1,28 @@
 # Record
 
-Generated from `events.jsonl` (423 events, head `052711bf5ecfe30d`). Chain check: **OK**.
+Generated from `events.jsonl` (439 events, head `caf02d73b35bc25c`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 158 | 29-128-1 | +1.87 | +1.3% | 35 | 64 | 20 | 2 |
-| longshots | 99 | 12-87-0 | -9.75 | -11.0% | 35 | 64 | 20 | 0 |
+| all | 158 | 29-128-1 | +1.87 | +1.3% | 35 | 64 | 26 | 2 |
+| longshots | 99 | 12-87-0 | -9.75 | -11.0% | 35 | 64 | 26 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-29T23:02 | 2026020630 | Kris Letang (PIT) anytime goal | +1400 | draftkings | longshots | open |  |
+| 2026-12-29T23:02 | 2026020629 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | open |  |
+| 2026-12-29T23:02 | 2026020629 | Marco Kasper (DET) anytime goal | +500 | draftkings | longshots | open |  |
+| 2026-12-29T23:02 | 2026020628 | Zemgus Girgensons (TBL) anytime goal | +750 | draftkings | longshots | open |  |
+| 2026-12-29T23:02 | 2026020628 | J.J. Moser (TBL) anytime goal | +2000 | draftkings | longshots | open |  |
+| 2026-12-29T23:02 | 2026020627 | Jordan Spence (OTT) anytime goal | +1600 | draftkings | longshots | open |  |
+| 2026-12-29T23:02 | 2026020627 | Jake Sanderson (OTT) anytime goal | +700 | draftkings | longshots | open |  |
+| 2026-12-29T23:02 | 2026020626 | Damon Severson (CBJ) anytime goal | +1000 | fanduel | longshots | open |  |
+| 2026-12-29T23:02 | 2026020626 | Valeri Nichushkin (CBJ) anytime goal | +380 | fanduel | longshots | open |  |
 | 2026-12-28T23:57 | 2026_16_NYG_DET | DET -7.5 | +104 | pinnacle | public | loss | -1.50 |
 | 2026-12-28T23:57 | 2026_16_NYG_DET | Malik Nabers under 6.5 receptions | -139 | draftkings | public | win | +0.72 |
 | 2026-12-28T23:57 | 2026_16_NYG_DET | Devin Singletary (NYG) anytime TD | +2500 | draftkings | public | loss | -0.50 |
@@ -142,5 +151,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-55 hidden picks: 20 open, 35 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+52 hidden picks: 17 open, 35 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
