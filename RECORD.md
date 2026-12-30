@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (474 events, head `7015aebdedc68471`). Chain check: **OK**.
+Generated from `events.jsonl` (477 events, head `f6f9d0ca2d8dabfc`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 175 | 31-143-1 | +2.37 | +1.5% | 41 | 75 | 15 | 2 |
-| longshots | 116 | 14-102-0 | -9.25 | -9.0% | 41 | 75 | 15 | 0 |
+| all | 178 | 31-146-1 | -0.13 | -0.1% | 42 | 77 | 12 | 2 |
+| longshots | 119 | 14-105-0 | -11.75 | -11.2% | 42 | 77 | 12 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -19,8 +19,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-30T01:02 | 2026020634 | Arseny Gritsyuk (NJD) anytime goal | +310 | fanduel | longshots | open |  |
 | 2026-12-30T01:02 | 2026020634 | Anthony Mantha (NJD) anytime goal | +550 | draftkings | longshots | open |  |
 | 2026-12-30T01:02 | 2026020633 | Aleksanteri Kaskimaki (STL) anytime goal | +750 | draftkings | longshots | open |  |
-| 2026-12-30T00:02 | 2026020632 | Zayne Parekh (CGY) anytime goal | +700 | fanduel | longshots | open |  |
-| 2026-12-30T00:02 | 2026020632 | Ty Dellandrea (SJS) anytime goal | +1800 | draftkings | longshots | open |  |
+| 2026-12-30T00:02 | 2026020632 | Zayne Parekh (CGY) anytime goal | +700 | fanduel | longshots | loss | -1.00 |
+| 2026-12-30T00:02 | 2026020632 | Ty Dellandrea (SJS) anytime goal | +1800 | draftkings | longshots | loss | -0.50 |
 | 2026-12-30T00:02 | 2026020631 | Alex Vlasic (CHI) anytime goal | +2500 | draftkings | longshots | loss | -0.50 |
 | 2026-12-30T00:02 | 2026020631 | Jonas Rondbjerg (VGK) anytime goal | +1700 | draftkings | longshots | win | +8.50 |
 | 2026-12-29T23:02 | 2026020630 | Kris Letang (PIT) anytime goal | +1400 | draftkings | longshots | loss | -0.50 |
@@ -160,5 +160,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-49 hidden picks: 8 open, 41 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+49 hidden picks: 7 open, 42 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
