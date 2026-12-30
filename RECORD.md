@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (458 events, head `8fe6fa70ed3ca8ea`). Chain check: **OK**.
+Generated from `events.jsonl` (461 events, head `749c45b15931412e`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 166 | 30-135-1 | +0.87 | +0.6% | 38 | 69 | 24 | 2 |
-| longshots | 107 | 13-94-0 | -10.75 | -11.3% | 38 | 69 | 24 | 0 |
+| all | 169 | 30-138-1 | -2.13 | -1.4% | 39 | 71 | 21 | 2 |
+| longshots | 110 | 13-97-0 | -13.75 | -14.0% | 39 | 71 | 21 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -19,8 +19,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-30T00:02 | 2026020631 | Alex Vlasic (CHI) anytime goal | +2500 | draftkings | longshots | open |  |
 | 2026-12-30T00:02 | 2026020631 | Jonas Rondbjerg (VGK) anytime goal | +1700 | draftkings | longshots | open |  |
 | 2026-12-29T23:02 | 2026020630 | Kris Letang (PIT) anytime goal | +1400 | draftkings | longshots | loss | -0.50 |
-| 2026-12-29T23:02 | 2026020629 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | open |  |
-| 2026-12-29T23:02 | 2026020629 | Marco Kasper (DET) anytime goal | +500 | draftkings | longshots | open |  |
+| 2026-12-29T23:02 | 2026020629 | Tye Kartye (NYR) anytime goal | +425 | draftkings | longshots | loss | -1.00 |
+| 2026-12-29T23:02 | 2026020629 | Marco Kasper (DET) anytime goal | +500 | draftkings | longshots | loss | -1.00 |
 | 2026-12-29T23:02 | 2026020628 | Zemgus Girgensons (TBL) anytime goal | +750 | draftkings | longshots | open |  |
 | 2026-12-29T23:02 | 2026020628 | J.J. Moser (TBL) anytime goal | +2000 | draftkings | longshots | open |  |
 | 2026-12-29T23:02 | 2026020627 | Jordan Spence (OTT) anytime goal | +1600 | draftkings | longshots | loss | -0.50 |
@@ -155,5 +155,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-54 hidden picks: 16 open, 38 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+54 hidden picks: 15 open, 39 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
