@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (477 events, head `f6f9d0ca2d8dabfc`). Chain check: **OK**.
+Generated from `events.jsonl` (480 events, head `dcf85ae480156a9d`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-30T02:03 | 2026020636 | Tristan Luneau (ANA) anytime goal | +1000 | draftkings | longshots | open |  |
+| 2026-12-30T02:03 | 2026020636 | Stian Solberg (ANA) anytime goal | +850 | fanduel | longshots | open |  |
 | 2026-12-30T01:43 | 2026020635 | Cam York (PHI) anytime goal | +1500 | fanduel | longshots | open |  |
 | 2026-12-30T01:43 | 2026020635 | Ryan Winterton (SEA) anytime goal | +700 | fanduel | longshots | open |  |
 | 2026-12-30T01:02 | 2026020634 | Arseny Gritsyuk (NJD) anytime goal | +310 | fanduel | longshots | open |  |
@@ -160,5 +162,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-49 hidden picks: 7 open, 42 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+47 hidden picks: 5 open, 42 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
