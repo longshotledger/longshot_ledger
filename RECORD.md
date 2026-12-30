@@ -1,21 +1,21 @@
 # Record
 
-Generated from `events.jsonl` (489 events, head `5db29bb0886c5722`). Chain check: **OK**.
+Generated from `events.jsonl` (492 events, head `647059e1a1179628`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 187 | 33-153-1 | +3.82 | +2.3% | 46 | 82 | 3 | 2 |
-| longshots | 128 | 16-112-0 | -7.80 | -6.9% | 46 | 82 | 3 | 0 |
+| all | 190 | 34-155-1 | +7.82 | +4.6% | 47 | 84 | 0 | 2 |
+| longshots | 131 | 17-114-0 | -3.80 | -3.3% | 47 | 84 | 0 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
-| 2026-12-30T02:03 | 2026020636 | Tristan Luneau (ANA) anytime goal | +1000 | draftkings | longshots | open |  |
-| 2026-12-30T02:03 | 2026020636 | Stian Solberg (ANA) anytime goal | +850 | fanduel | longshots | open |  |
+| 2026-12-30T02:03 | 2026020636 | Tristan Luneau (ANA) anytime goal | +1000 | draftkings | longshots | loss | -0.50 |
+| 2026-12-30T02:03 | 2026020636 | Stian Solberg (ANA) anytime goal | +850 | fanduel | longshots | loss | -1.00 |
 | 2026-12-30T01:43 | 2026020635 | Cam York (PHI) anytime goal | +1500 | fanduel | longshots | loss | -0.50 |
 | 2026-12-30T01:43 | 2026020635 | Ryan Winterton (SEA) anytime goal | +700 | fanduel | longshots | loss | -1.00 |
 | 2026-12-30T01:02 | 2026020634 | Arseny Gritsyuk (NJD) anytime goal | +310 | fanduel | longshots | loss | -1.00 |
@@ -162,5 +162,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-47 hidden picks: 1 open, 46 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+47 hidden picks: 0 open, 47 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
