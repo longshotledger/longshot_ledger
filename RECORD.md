@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (495 events, head `3ca2107903d33e5e`). Chain check: **OK**.
+Generated from `events.jsonl` (499 events, head `80d29e5837c3e3ed`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,9 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-30T19:58 | 2026020637 | Tom Wilson (WSH) anytime goal | +340 | draftkings | longshots | open |  |
+| 2026-12-30T19:58 | 2026020637 | Aliaksei Protas (WSH) anytime goal | +380 | fanduel | longshots | open |  |
+| 2026-12-30T19:58 | 2026020637 | Alex Ovechkin (WSH) anytime goal | +420 | fanduel | longshots | open |  |
 | 2026-12-30T02:03 | 2026020636 | Tristan Luneau (ANA) anytime goal | +1000 | draftkings | longshots | loss | -0.50 |
 | 2026-12-30T02:03 | 2026020636 | Stian Solberg (ANA) anytime goal | +850 | fanduel | longshots | loss | -1.00 |
 | 2026-12-30T01:43 | 2026020635 | Cam York (PHI) anytime goal | +1500 | fanduel | longshots | loss | -0.50 |
@@ -162,5 +165,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-50 hidden picks: 3 open, 47 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+47 hidden picks: 0 open, 47 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
