@@ -1,21 +1,21 @@
 # Record
 
-Generated from `events.jsonl` (575 events, head `66fc2fff96a1e91d`). Chain check: **OK**.
+Generated from `events.jsonl` (577 events, head `1058d36661ceb106`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 215 | 37-177-1 | +6.62 | +3.5% | 53 | 103 | 5 | 2 |
-| longshots | 156 | 20-136-0 | -5.00 | -3.6% | 53 | 103 | 5 | 0 |
+| all | 217 | 37-179-1 | +4.62 | +2.4% | 53 | 105 | 3 | 2 |
+| longshots | 158 | 20-138-0 | -7.00 | -5.0% | 53 | 105 | 3 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
-| 2026-12-31T18:59 | 2026020646 | Raphael Lavoie (VGK) anytime goal | +700 | draftkings | longshots | open |  |
-| 2026-12-31T18:59 | 2026020646 | Pius Suter (STL) anytime goal | +650 | draftkings | longshots | open |  |
+| 2026-12-31T18:59 | 2026020646 | Raphael Lavoie (VGK) anytime goal | +700 | draftkings | longshots | loss | -1.00 |
+| 2026-12-31T18:59 | 2026020646 | Pius Suter (STL) anytime goal | +650 | draftkings | longshots | loss | -1.00 |
 | 2026-12-31T17:59 | 2026020645 | Anthony Beauvillier (WSH) anytime goal | +625 | fanduel | longshots | loss | -1.00 |
 | 2026-12-31T17:59 | 2026020645 | Tom Wilson (WSH) anytime goal | +380 | fanduel | longshots | loss | -1.00 |
 | 2026-12-31T17:59 | 2026020644 | Mike Matheson (MTL) anytime goal | +1100 | draftkings | longshots | loss | -0.50 |
