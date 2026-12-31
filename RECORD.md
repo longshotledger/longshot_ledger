@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (549 events, head `3cce78988c647c0c`). Chain check: **OK**.
+Generated from `events.jsonl` (558 events, head `31ee5081f09eb226`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,14 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-31T17:59 | 2026020645 | Anthony Beauvillier (WSH) anytime goal | +625 | fanduel | longshots | open |  |
+| 2026-12-31T17:59 | 2026020645 | Tom Wilson (WSH) anytime goal | +380 | fanduel | longshots | open |  |
+| 2026-12-31T17:59 | 2026020644 | Mike Matheson (MTL) anytime goal | +1100 | draftkings | longshots | open |  |
+| 2026-12-31T17:59 | 2026020643 | Sean Walker (CAR) anytime goal | +800 | draftkings | longshots | open |  |
+| 2026-12-31T17:59 | 2026020643 | K'Andre Miller (CAR) anytime goal | +1000 | caesars | longshots | open |  |
+| 2026-12-31T17:59 | 2026020642 | Kris Letang (PIT) anytime goal | +1300 | draftkings | longshots | open |  |
+| 2026-12-31T17:59 | 2026020642 | Rutger McGroarty (PIT) anytime goal | +525 | fanduel | longshots | open |  |
+| 2026-12-31T17:59 | 2026020642 | Ben Kindel (PIT) anytime goal | +380 | fanduel | longshots | open |  |
 | 2026-12-31T01:58 | 2026020641 | Trevor Moore (LAK) anytime goal | +460 | fanduel | longshots | loss | -1.00 |
 | 2026-12-31T01:58 | 2026020641 | Mats Zuccarello (LAK) anytime goal | +425 | draftkings | longshots | loss | -1.00 |
 | 2026-12-31T01:28 | 2026020640 | Frederick Gaudreau (SEA) anytime goal | +600 | fanduel | longshots | loss | -1.00 |
@@ -173,5 +181,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-63 hidden picks: 13 open, 50 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+55 hidden picks: 5 open, 50 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
