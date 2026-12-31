@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (570 events, head `23101730db30531c`). Chain check: **OK**.
+Generated from `events.jsonl` (572 events, head `d4caf758aca94435`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 213 | 37-175-1 | +8.12 | +4.3% | 53 | 101 | 4 | 2 |
-| longshots | 154 | 20-134-0 | -3.50 | -2.6% | 53 | 101 | 4 | 0 |
+| all | 215 | 37-177-1 | +6.62 | +3.5% | 53 | 103 | 2 | 2 |
+| longshots | 156 | 20-136-0 | -5.00 | -3.6% | 53 | 103 | 2 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -19,8 +19,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-31T17:59 | 2026020645 | Anthony Beauvillier (WSH) anytime goal | +625 | fanduel | longshots | loss | -1.00 |
 | 2026-12-31T17:59 | 2026020645 | Tom Wilson (WSH) anytime goal | +380 | fanduel | longshots | loss | -1.00 |
 | 2026-12-31T17:59 | 2026020644 | Mike Matheson (MTL) anytime goal | +1100 | draftkings | longshots | loss | -0.50 |
-| 2026-12-31T17:59 | 2026020643 | Sean Walker (CAR) anytime goal | +800 | draftkings | longshots | open |  |
-| 2026-12-31T17:59 | 2026020643 | K'Andre Miller (CAR) anytime goal | +1000 | caesars | longshots | open |  |
+| 2026-12-31T17:59 | 2026020643 | Sean Walker (CAR) anytime goal | +800 | draftkings | longshots | loss | -1.00 |
+| 2026-12-31T17:59 | 2026020643 | K'Andre Miller (CAR) anytime goal | +1000 | caesars | longshots | loss | -0.50 |
 | 2026-12-31T17:59 | 2026020642 | Kris Letang (PIT) anytime goal | +1300 | draftkings | longshots | loss | -0.50 |
 | 2026-12-31T17:59 | 2026020642 | Rutger McGroarty (PIT) anytime goal | +525 | fanduel | longshots | loss | -1.00 |
 | 2026-12-31T17:59 | 2026020642 | Ben Kindel (PIT) anytime goal | +380 | fanduel | longshots | loss | -1.00 |
