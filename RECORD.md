@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (567 events, head `6bc4ac530e11af80`). Chain check: **OK**.
+Generated from `events.jsonl` (570 events, head `23101730db30531c`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 210 | 37-172-1 | +10.62 | +5.7% | 51 | 100 | 7 | 2 |
-| longshots | 151 | 20-131-0 | -1.00 | -0.8% | 51 | 100 | 7 | 0 |
+| all | 213 | 37-175-1 | +8.12 | +4.3% | 53 | 101 | 4 | 2 |
+| longshots | 154 | 20-134-0 | -3.50 | -2.6% | 53 | 101 | 4 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -18,7 +18,7 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | 2026-12-31T18:59 | 2026020646 | Pius Suter (STL) anytime goal | +650 | draftkings | longshots | open |  |
 | 2026-12-31T17:59 | 2026020645 | Anthony Beauvillier (WSH) anytime goal | +625 | fanduel | longshots | loss | -1.00 |
 | 2026-12-31T17:59 | 2026020645 | Tom Wilson (WSH) anytime goal | +380 | fanduel | longshots | loss | -1.00 |
-| 2026-12-31T17:59 | 2026020644 | Mike Matheson (MTL) anytime goal | +1100 | draftkings | longshots | open |  |
+| 2026-12-31T17:59 | 2026020644 | Mike Matheson (MTL) anytime goal | +1100 | draftkings | longshots | loss | -0.50 |
 | 2026-12-31T17:59 | 2026020643 | Sean Walker (CAR) anytime goal | +800 | draftkings | longshots | open |  |
 | 2026-12-31T17:59 | 2026020643 | K'Andre Miller (CAR) anytime goal | +1000 | caesars | longshots | open |  |
 | 2026-12-31T17:59 | 2026020642 | Kris Letang (PIT) anytime goal | +1300 | draftkings | longshots | loss | -0.50 |
@@ -183,5 +183,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-53 hidden picks: 2 open, 51 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+53 hidden picks: 0 open, 53 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
