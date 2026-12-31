@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (558 events, head `31ee5081f09eb226`). Chain check: **OK**.
+Generated from `events.jsonl` (561 events, head `d62ec287a1b0a1fd`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,8 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-31T18:59 | 2026020646 | Raphael Lavoie (VGK) anytime goal | +700 | draftkings | longshots | open |  |
+| 2026-12-31T18:59 | 2026020646 | Pius Suter (STL) anytime goal | +650 | draftkings | longshots | open |  |
 | 2026-12-31T17:59 | 2026020645 | Anthony Beauvillier (WSH) anytime goal | +625 | fanduel | longshots | open |  |
 | 2026-12-31T17:59 | 2026020645 | Tom Wilson (WSH) anytime goal | +380 | fanduel | longshots | open |  |
 | 2026-12-31T17:59 | 2026020644 | Mike Matheson (MTL) anytime goal | +1100 | draftkings | longshots | open |  |
@@ -181,5 +183,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-55 hidden picks: 5 open, 50 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+53 hidden picks: 3 open, 50 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
