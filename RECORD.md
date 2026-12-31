@@ -1,21 +1,21 @@
 # Record
 
-Generated from `events.jsonl` (533 events, head `e22326a1e46efa0d`). Chain check: **OK**.
+Generated from `events.jsonl` (536 events, head `b9ee79044a6a4231`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 201 | 36-164-1 | +14.12 | +7.9% | 49 | 93 | 3 | 2 |
-| longshots | 142 | 19-123-0 | +2.50 | +2.0% | 49 | 93 | 3 | 0 |
+| all | 204 | 36-167-1 | +11.12 | +6.1% | 50 | 95 | 0 | 2 |
+| longshots | 145 | 19-126-0 | -0.50 | -0.4% | 50 | 95 | 0 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
-| 2026-12-31T01:58 | 2026020641 | Trevor Moore (LAK) anytime goal | +460 | fanduel | longshots | open |  |
-| 2026-12-31T01:58 | 2026020641 | Mats Zuccarello (LAK) anytime goal | +425 | draftkings | longshots | open |  |
+| 2026-12-31T01:58 | 2026020641 | Trevor Moore (LAK) anytime goal | +460 | fanduel | longshots | loss | -1.00 |
+| 2026-12-31T01:58 | 2026020641 | Mats Zuccarello (LAK) anytime goal | +425 | draftkings | longshots | loss | -1.00 |
 | 2026-12-31T01:28 | 2026020640 | Frederick Gaudreau (SEA) anytime goal | +600 | fanduel | longshots | loss | -1.00 |
 | 2026-12-30T23:28 | 2026020639 | Mason Lohrei (BOS) anytime goal | +1100 | draftkings | longshots | loss | -0.50 |
 | 2026-12-30T23:28 | 2026020639 | Matt Savoie (EDM) anytime goal | +800 | draftkings | longshots | loss | -1.00 |
@@ -173,5 +173,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-50 hidden picks: 1 open, 49 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+50 hidden picks: 0 open, 50 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
