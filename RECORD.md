@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (520 events, head `96fda59bcbdde806`). Chain check: **OK**.
+Generated from `events.jsonl` (523 events, head `cd76f02667dd6b0e`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 193 | 35-157-1 | +9.62 | +5.6% | 47 | 87 | 11 | 2 |
-| longshots | 134 | 18-116-0 | -2.00 | -1.7% | 47 | 87 | 11 | 0 |
+| all | 196 | 36-159-1 | +18.12 | +10.4% | 47 | 90 | 8 | 2 |
+| longshots | 137 | 19-118-0 | +6.50 | +5.4% | 47 | 90 | 8 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -16,9 +16,9 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 |---|---|---|---|---|---|---|---|
 | 2026-12-30T23:28 | 2026020639 | Mason Lohrei (BOS) anytime goal | +1100 | draftkings | longshots | open |  |
 | 2026-12-30T23:28 | 2026020639 | Matt Savoie (EDM) anytime goal | +800 | draftkings | longshots | open |  |
-| 2026-12-30T22:58 | 2026020638 | Anton Lundell (FLA) anytime goal | +390 | fanduel | longshots | open |  |
-| 2026-12-30T22:58 | 2026020638 | Uvis Balinskis (FLA) anytime goal | +2000 | draftkings | longshots | open |  |
-| 2026-12-30T22:58 | 2026020638 | Aaron Ekblad (FLA) anytime goal | +1300 | draftkings | longshots | open |  |
+| 2026-12-30T22:58 | 2026020638 | Anton Lundell (FLA) anytime goal | +390 | fanduel | longshots | loss | -1.00 |
+| 2026-12-30T22:58 | 2026020638 | Uvis Balinskis (FLA) anytime goal | +2000 | draftkings | longshots | win | +10.00 |
+| 2026-12-30T22:58 | 2026020638 | Aaron Ekblad (FLA) anytime goal | +1300 | draftkings | longshots | loss | -0.50 |
 | 2026-12-30T19:58 | 2026020637 | Tom Wilson (WSH) anytime goal | +340 | draftkings | longshots | loss | -1.00 |
 | 2026-12-30T19:58 | 2026020637 | Aliaksei Protas (WSH) anytime goal | +380 | fanduel | longshots | win | +3.80 |
 | 2026-12-30T19:58 | 2026020637 | Alex Ovechkin (WSH) anytime goal | +420 | fanduel | longshots | loss | -1.00 |
