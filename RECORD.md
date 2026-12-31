@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (526 events, head `f22063480384b68f`). Chain check: **OK**.
+Generated from `events.jsonl` (528 events, head `6c96fed1500e7b34`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,7 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-31T01:28 | 2026020640 | Frederick Gaudreau (SEA) anytime goal | +600 | fanduel | longshots | open |  |
 | 2026-12-30T23:28 | 2026020639 | Mason Lohrei (BOS) anytime goal | +1100 | draftkings | longshots | loss | -0.50 |
 | 2026-12-30T23:28 | 2026020639 | Matt Savoie (EDM) anytime goal | +800 | draftkings | longshots | loss | -1.00 |
 | 2026-12-30T22:58 | 2026020638 | Anton Lundell (FLA) anytime goal | +390 | fanduel | longshots | loss | -1.00 |
@@ -170,5 +171,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-53 hidden picks: 5 open, 48 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+52 hidden picks: 4 open, 48 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
