@@ -1,13 +1,13 @@
 # Record
 
-Generated from `events.jsonl` (585 events, head `a38b796b34f256f2`). Chain check: **OK**.
+Generated from `events.jsonl` (588 events, head `9e8872d61368db7d`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
 | Tier | Graded | W-L-P | Units | ROI | Hidden graded | Revealed | Open | Void |
 |---|---|---|---|---|---|---|---|---|
-| all | 217 | 37-179-1 | +4.62 | +2.4% | 53 | 105 | 5 | 2 |
-| longshots | 158 | 20-138-0 | -7.00 | -5.0% | 53 | 105 | 5 | 0 |
+| all | 220 | 38-181-1 | +6.52 | +3.3% | 53 | 108 | 2 | 2 |
+| longshots | 161 | 21-140-0 | -5.10 | -3.6% | 53 | 108 | 2 | 0 |
 | public | 59 | 17-41-1 | +11.62 | +21.7% | 0 | 0 | 0 | 2 |
 
 ## Picks in the clear (public and revealed)
@@ -15,9 +15,9 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
 | 2026-12-31T23:59 | 2026020648 | Yegor Sharangovich (CGY) anytime goal | +370 | fanduel | longshots | open |  |
-| 2026-12-31T21:59 | 2026020647 | Vincent Trocheck (UTA) anytime goal | +390 | fanduel | longshots | open |  |
-| 2026-12-31T21:59 | 2026020647 | T.J. Hughes (COL) anytime goal | +450 | draftkings | longshots | open |  |
-| 2026-12-31T21:59 | 2026020647 | Cale Makar (COL) anytime goal | +350 | fanduel | longshots | open |  |
+| 2026-12-31T21:59 | 2026020647 | Vincent Trocheck (UTA) anytime goal | +390 | fanduel | longshots | win | +3.90 |
+| 2026-12-31T21:59 | 2026020647 | T.J. Hughes (COL) anytime goal | +450 | draftkings | longshots | loss | -1.00 |
+| 2026-12-31T21:59 | 2026020647 | Cale Makar (COL) anytime goal | +350 | fanduel | longshots | loss | -1.00 |
 | 2026-12-31T18:59 | 2026020646 | Raphael Lavoie (VGK) anytime goal | +700 | draftkings | longshots | loss | -1.00 |
 | 2026-12-31T18:59 | 2026020646 | Pius Suter (STL) anytime goal | +650 | draftkings | longshots | loss | -1.00 |
 | 2026-12-31T17:59 | 2026020645 | Anthony Beauvillier (WSH) anytime goal | +625 | fanduel | longshots | loss | -1.00 |
