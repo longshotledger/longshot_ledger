@@ -1,6 +1,6 @@
 # Record
 
-Generated from `events.jsonl` (583 events, head `79c6783065733b2b`). Chain check: **OK**.
+Generated from `events.jsonl` (585 events, head `a38b796b34f256f2`). Chain check: **OK**.
 
 Every pick counts, hidden or not. Units at the posted price: each pick at the stake set when it was logged (0.5u, 1u or 1.5u by kind of bet; rules and dates in METHOD.md). ROI is units over units risked.
 
@@ -14,6 +14,7 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 | Logged (UTC) | Game | Pick | Odds | Book | Tier | Result | Units |
 |---|---|---|---|---|---|---|---|
+| 2026-12-31T23:59 | 2026020648 | Yegor Sharangovich (CGY) anytime goal | +370 | fanduel | longshots | open |  |
 | 2026-12-31T21:59 | 2026020647 | Vincent Trocheck (UTA) anytime goal | +390 | fanduel | longshots | open |  |
 | 2026-12-31T21:59 | 2026020647 | T.J. Hughes (COL) anytime goal | +450 | draftkings | longshots | open |  |
 | 2026-12-31T21:59 | 2026020647 | Cale Makar (COL) anytime goal | +350 | fanduel | longshots | open |  |
@@ -186,5 +187,5 @@ Every pick counts, hidden or not. Units at the posted price: each pick at the st
 
 ## Hidden picks
 
-55 hidden picks: 2 open, 53 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
+54 hidden picks: 1 open, 53 graded, 0 void. Each is a commitment in the chain; subscribers can decrypt and check every one.
 
